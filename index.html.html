@@ -1,0 +1,2262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="theme-color" content="#0e0d0b">
+<style>
+  * { -webkit-tap-highlight-color: transparent; }
+  input, select, textarea, button { font-size: 16px; }
+</style>
+
+<!-- ── SEO 기본 ── -->
+<title>폐업몰 — 폐업 집기 전문 직거래 플랫폼 | 업소용 냉장고·주방기기·카페장비 중고거래</title>
+<meta name="description" content="폐업하는 사장님의 업소용 집기를 직접 거래하세요. 냉장고·에스프레소 머신·포스기·주방기기·헬스기구·의료장비까지. 등록 무료, 수수료 6%, 세금계산서 발급 가능.">
+<meta name="keywords" content="폐업몰,폐업집기,업소용냉장고,업소용중고,카페장비중고,에스프레소머신중고,포스기중고,주방기기중고,폐업정리,업소용가구중고,헬스기구중고,의료장비중고,폐업직거래">
+<meta name="author" content="폐업몰">
+<meta name="robots" content="index, follow">
+<meta name="language" content="Korean">
+<link rel="canonical" href="https://peyeomall.com">
+
+<!-- ── Open Graph (카카오톡·페이스북 공유) ── -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="폐업몰">
+<meta property="og:title" content="폐업몰 — 폐업 집기 전문 직거래 플랫폼">
+<meta property="og:description" content="고물상에 헐값으로 넘기지 마세요. 폐업몰에서 필요한 사람한테 직접 파세요. 업소용 냉장고부터 에스프레소 머신, 포스기까지.">
+<meta property="og:url" content="https://peyeomall.com">
+<meta property="og:image" content="https://peyeomall.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+
+<!-- ── Twitter Card ── -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="폐업몰 — 폐업 집기 전문 직거래 플랫폼">
+<meta name="twitter:description" content="고물상에 헐값으로 넘기지 마세요. 폐업몰에서 직접 파세요.">
+<meta name="twitter:image" content="https://peyeomall.com/og-image.jpg">
+
+<!-- ── 구조화 데이터 (JSON-LD) ── -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "폐업몰",
+  "alternateName": "peyeomall",
+  "url": "https://peyeomall.com",
+  "description": "폐업하는 사장님의 업소용 집기 전문 직거래 플랫폼",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://peyeomall.com?q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "폐업몰",
+    "url": "https://peyeomall.com"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "폐업몰",
+  "url": "https://peyeomall.com",
+  "description": "폐업 집기 전문 직거래 플랫폼. 업소용 냉장고, 카페장비, 주방기기, 의료장비 등 12개 업종 취급.",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "availableLanguage": "Korean"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Bebas+Neue&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- ── PWA ── -->
+<link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="폐업몰">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js')
+      .then(reg => console.log('SW 등록됨:', reg.scope))
+      .catch(err => console.log('SW 실패:', err));
+  });
+}
+let deferredPrompt;
+window.addEventListener('beforeinstallprompt', e => {
+  e.preventDefault();
+  deferredPrompt = e;
+  document.getElementById('pwa-install-btn') &&
+    (document.getElementById('pwa-install-btn').style.display = 'flex');
+});
+</script>
+<style>
+  :root {
+    --black: #0e0d0b;
+    --white: #f5f2eb;
+    --cream: #f0ebe0;
+    --orange: #e85c2a;
+    --orange-dark: #c44a1f;
+    --orange-pale: #fdf0ea;
+    --gray-100: #f5f4f0;
+    --gray-200: #e8e6df;
+    --gray-400: #b0aea5;
+    --gray-600: #6b6960;
+    --gray-800: #2e2d29;
+    --card-radius: 16px;
+    --font-display: 'Bebas Neue', sans-serif;
+    --font-body: 'Noto Sans KR', sans-serif;
+    --font-mono: 'DM Mono', monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--white);
+    color: var(--black);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(245,242,235,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--gray-200);
+    padding: 0 5%;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 60px;
+  }
+  .nav-logo {
+    font-family: var(--font-display);
+    font-size: 28px;
+    letter-spacing: 2px;
+    color: var(--black);
+    display: flex; align-items: center; gap: 6px;
+  }
+  .nav-logo span { color: var(--orange); }
+  .nav-links { display: flex; gap: 28px; align-items: center; }
+  .nav-links a {
+    text-decoration: none; color: var(--gray-600);
+    font-size: 14px; font-weight: 400;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--black); }
+  .nav-cta {
+    background: var(--black); color: var(--white) !important;
+    padding: 8px 20px; border-radius: 100px;
+    font-weight: 500 !important; font-size: 13px !important;
+    transition: background 0.2s !important;
+  }
+  .nav-cta:hover { background: var(--orange) !important; }
+
+  /* ── HERO ── */
+  .hero {
+    padding: 100px 5% 80px;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 60px; align-items: center;
+    min-height: 92vh;
+    position: relative;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 60% 80% at 70% 50%, #fce8dc 0%, transparent 65%);
+    pointer-events: none;
+  }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--orange); color: white;
+    font-size: 11px; font-weight: 500; letter-spacing: 2px;
+    padding: 5px 14px; border-radius: 100px;
+    margin-bottom: 24px; text-transform: uppercase;
+  }
+  .hero-eyebrow::before {
+    content: ''; width: 6px; height: 6px; border-radius: 50%;
+    background: white; animation: pulse 1.5s infinite;
+  }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.5)} }
+
+  .hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(64px, 7vw, 96px);
+    line-height: 0.95;
+    letter-spacing: 2px;
+    color: var(--black);
+    margin-bottom: 20px;
+  }
+  .hero-title em {
+    font-style: normal; color: var(--orange);
+    display: block;
+  }
+  .hero-sub {
+    font-size: 16px; color: var(--gray-600);
+    line-height: 1.7; max-width: 420px;
+    margin-bottom: 40px;
+  }
+  .hero-sub strong { color: var(--black); font-weight: 500; }
+
+  .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--black); color: var(--white);
+    padding: 14px 28px; border-radius: 100px;
+    font-size: 15px; font-weight: 500;
+    text-decoration: none; cursor: pointer; border: none;
+    transition: all 0.25s;
+  }
+  .btn-primary:hover { background: var(--orange); transform: translateY(-2px); }
+  .btn-secondary {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: transparent; color: var(--black);
+    padding: 14px 28px; border-radius: 100px;
+    border: 1.5px solid var(--gray-200);
+    font-size: 15px; font-weight: 400;
+    text-decoration: none; cursor: pointer;
+    transition: all 0.25s; font-family: var(--font-body);
+  }
+  .btn-secondary:hover { border-color: var(--black); transform: translateY(-2px); }
+
+  .hero-stats {
+    display: flex; gap: 32px; margin-top: 48px;
+    padding-top: 40px; border-top: 1px solid var(--gray-200);
+  }
+  .stat-num {
+    font-family: var(--font-display);
+    font-size: 36px; color: var(--black); letter-spacing: 1px;
+  }
+  .stat-num span { color: var(--orange); }
+  .stat-label { font-size: 12px; color: var(--gray-600); margin-top: 2px; }
+
+  /* Hero Right — featured card */
+  .hero-visual { position: relative; }
+  .featured-card {
+    background: var(--black); border-radius: 24px;
+    overflow: hidden; position: relative;
+  }
+  .featured-img {
+    width: 100%; height: 280px; object-fit: cover;
+    background: linear-gradient(135deg, #2a2825 0%, #1a1916 100%);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 80px;
+  }
+  .featured-body { padding: 24px; }
+  .tag-badge {
+    display: inline-block;
+    background: var(--orange); color: white;
+    font-size: 11px; font-weight: 500; letter-spacing: 1px;
+    padding: 4px 10px; border-radius: 6px;
+    text-transform: uppercase; margin-bottom: 10px;
+  }
+  .featured-title { font-size: 18px; font-weight: 500; color: white; margin-bottom: 6px; }
+  .featured-price {
+    font-family: var(--font-mono); font-size: 22px;
+    color: var(--orange); letter-spacing: -0.5px;
+  }
+  .featured-meta { font-size: 12px; color: #888; margin-top: 4px; }
+
+  .mini-cards {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 12px; margin-top: 12px;
+  }
+  .mini-card {
+    background: var(--cream); border-radius: 14px;
+    padding: 16px; display: flex; flex-direction: column; gap: 4px;
+    cursor: pointer; transition: all 0.2s; border: 1.5px solid transparent;
+  }
+  .mini-card:hover { border-color: var(--orange); transform: translateY(-2px); }
+  .mini-card-emoji { font-size: 24px; }
+  .mini-card-name { font-size: 13px; font-weight: 500; }
+  .mini-card-price { font-family: var(--font-mono); font-size: 13px; color: var(--orange); }
+
+  /* ── MARQUEE ── */
+  .marquee-wrap {
+    background: var(--black); padding: 14px 0;
+    overflow: hidden; border-top: 1px solid #222;
+  }
+  .marquee {
+    display: flex; gap: 48px;
+    animation: marquee 25s linear infinite;
+    white-space: nowrap;
+  }
+  @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+  .marquee-item {
+    font-family: var(--font-mono); font-size: 13px;
+    color: #666; display: flex; align-items: center; gap: 12px;
+  }
+  .marquee-item strong { color: var(--orange); }
+  .marquee-dot { width: 4px; height: 4px; border-radius: 50%; background: #333; }
+
+  /* ── SECTION COMMON ── */
+  section { padding: 80px 5%; }
+  .section-label {
+    font-family: var(--font-mono); font-size: 11px; letter-spacing: 3px;
+    color: var(--orange); text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .section-title {
+    font-family: var(--font-display); font-size: clamp(36px, 4vw, 52px);
+    letter-spacing: 1px; line-height: 1; margin-bottom: 48px;
+  }
+
+  /* ── CATEGORIES ── */
+  .categories { background: var(--cream); }
+  .cat-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 0;
+    border: 1px solid var(--gray-200); border-radius: var(--card-radius);
+    overflow: hidden;
+  }
+  .cat-card {
+    background: white;
+    padding: 32px 28px;
+    display: flex; flex-direction: column; gap: 10px;
+    cursor: pointer; transition: all 0.25s;
+    border-right: 1px solid var(--gray-200);
+    border-bottom: 1px solid var(--gray-200);
+    position: relative; overflow: hidden;
+  }
+  .cat-card:nth-child(3n) { border-right: none; }
+  .cat-card:nth-last-child(-n+3):nth-child(3n+1),
+  .cat-card:nth-last-child(-n+3):nth-child(3n+2),
+  .cat-card:nth-last-child(-n+3):nth-child(3n) { border-bottom: none; }
+  .cat-card:hover {
+    background: var(--black);
+  }
+  .cat-card:hover .cat-name { color: white; }
+  .cat-card:hover .cat-sub { color: var(--orange); }
+  .cat-card:hover .cat-count { color: #555; }
+  .cat-emoji { font-size: 36px; margin-bottom: 4px; }
+  .cat-name { font-size: 17px; font-weight: 500; transition: color 0.25s; }
+  .cat-sub { font-size: 13px; color: var(--gray-600); transition: color 0.25s; line-height: 1.5; }
+  .cat-count { font-family: var(--font-mono); font-size: 11px; color: var(--gray-600); margin-top: 4px; transition: color 0.25s; }
+
+  /* ── LISTINGS ── */
+  .listings-header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    margin-bottom: 32px;
+  }
+  .filter-tabs {
+    display: flex; gap: 8px;
+  }
+  .filter-tab {
+    padding: 7px 16px; border-radius: 100px;
+    font-size: 13px; font-weight: 400; cursor: pointer;
+    border: 1px solid var(--gray-200); background: white;
+    transition: all 0.15s; font-family: var(--font-body);
+  }
+  .filter-tab.active, .filter-tab:hover {
+    background: var(--black); color: white; border-color: var(--black);
+  }
+
+  .listing-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+  }
+  .listing-card {
+    background: white; border-radius: var(--card-radius);
+    overflow: hidden; cursor: pointer;
+    transition: all 0.25s;
+    border: 1px solid var(--gray-200);
+  }
+  .listing-card:hover { transform: translateY(-6px); box-shadow: 0 16px 48px rgba(0,0,0,0.1); border-color: transparent; }
+  .listing-img {
+    width: 100%; height: 200px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 56px; position: relative;
+  }
+  .listing-badge {
+    position: absolute; top: 12px; left: 12px;
+    font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px;
+    padding: 4px 10px; border-radius: 6px;
+    text-transform: uppercase;
+  }
+  .badge-new { background: var(--black); color: white; }
+  .badge-hot { background: var(--orange); color: white; }
+  .badge-sale { background: #e8f5e9; color: #2e7d32; }
+
+  .listing-body { padding: 16px 18px 20px; }
+  .listing-cat { font-size: 11px; color: var(--gray-600); margin-bottom: 6px; letter-spacing: 0.5px; }
+  .listing-name { font-size: 15px; font-weight: 500; margin-bottom: 4px; line-height: 1.4; }
+  .listing-loc { font-size: 12px; color: var(--gray-600); margin-bottom: 12px; }
+  .listing-footer { display: flex; justify-content: space-between; align-items: center; }
+  .listing-price { font-family: var(--font-mono); font-size: 18px; font-weight: 500; color: var(--black); }
+  .listing-price .orig { font-size: 12px; color: #bbb; text-decoration: line-through; display: block; font-weight: 400; }
+  .listing-contact {
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--orange-pale); border: none; cursor: pointer;
+    font-size: 16px; display: flex; align-items: center; justify-content: center;
+    transition: background 0.2s;
+  }
+  .listing-contact:hover { background: var(--orange); }
+
+  /* ── HOW IT WORKS ── */
+  .how { background: var(--black); color: white; }
+  .how .section-title { color: white; }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: 0; }
+  .step {
+    padding: 40px 32px;
+    border-right: 1px solid #222;
+    position: relative;
+  }
+  .step:last-child { border-right: none; }
+  .step-num {
+    font-family: var(--font-display); font-size: 72px;
+    color: #222; line-height: 1; margin-bottom: 20px;
+    transition: color 0.3s;
+  }
+  .step:hover .step-num { color: var(--orange); }
+  .step-title { font-size: 17px; font-weight: 500; margin-bottom: 10px; }
+  .step-desc { font-size: 13px; color: #888; line-height: 1.7; }
+
+  /* ── REGISTER CTA ── */
+  .register-cta {
+    background: var(--orange); padding: 80px 5%;
+    display: grid; grid-template-columns: 1fr auto;
+    align-items: center; gap: 40px;
+  }
+  .cta-title {
+    font-family: var(--font-display);
+    font-size: clamp(40px, 5vw, 64px);
+    color: white; letter-spacing: 1px; line-height: 1;
+  }
+  .cta-sub { font-size: 16px; color: rgba(255,255,255,0.7); margin-top: 10px; }
+  .btn-white {
+    background: white; color: var(--orange);
+    padding: 16px 36px; border-radius: 100px;
+    font-size: 15px; font-weight: 700;
+    border: none; cursor: pointer; white-space: nowrap;
+    transition: transform 0.2s; font-family: var(--font-body);
+  }
+  .btn-white:hover { transform: scale(1.04); }
+
+  /* ── 거래 후기 ── */
+  .star-btn { font-size:28px;background:none;border:none;cursor:pointer;color:#ddd;transition:color 0.1s;line-height:1;padding:0; }
+  .star-btn.active { color:#f5a623; }
+  .review-tag { padding:7px 14px;border:1.5px solid var(--gray-200);border-radius:100px;background:white;font-size:12px;cursor:pointer;font-family:var(--font-body);color:var(--black);transition:all 0.15s; }
+  .review-tag.active { background:var(--black);color:white;border-color:var(--black); }
+  /* ── 마이페이지 ── */
+  .mypage-menu { width:100%;padding:13px 16px;text-align:left;background:none;border:none;border-radius:10px;font-size:14px;cursor:pointer;font-family:var(--font-body);color:var(--black);transition:background 0.15s; }
+  .mypage-menu:hover { background:var(--gray-100); }
+  /* ── 안전거래 배지 ── */
+  .safety-badge { display:inline-flex;align-items:center;gap:5px;background:#e8f5e9;color:#2e7d32;font-size:11px;font-weight:500;padding:4px 10px;border-radius:100px;cursor:pointer;border:none;font-family:var(--font-body);transition:background 0.15s; }
+  .safety-badge:hover { background:#c8e6c9; }
+
+  /* ── 매물 등록 폼 ── */
+  .reg-step {
+    display: flex; flex-direction: column; align-items: center; gap: 4px;
+    flex: 1;
+  }
+  .reg-step-num {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--gray-200); color: var(--gray-600);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 500; transition: all 0.2s;
+  }
+  .reg-step.active .reg-step-num { background: var(--black); color: white; }
+  .reg-step.done .reg-step-num { background: #2e7d32; color: white; }
+  .reg-step-label { font-size: 11px; color: var(--gray-600); }
+  .reg-step.active .reg-step-label { color: var(--black); font-weight: 500; }
+  .reg-step-line {
+    flex: 0 0 24px; height: 1px; background: var(--gray-200);
+    margin-top: 14px; align-self: flex-start;
+  }
+  .cat-btn {
+    background: var(--gray-100); border: 1.5px solid transparent;
+    border-radius: 12px; padding: 10px 6px; font-size: 11px;
+    cursor: pointer; text-align: center; line-height: 1.5;
+    transition: all 0.15s; font-family: var(--font-body);
+    color: var(--black);
+  }
+  .cat-btn:hover { border-color: var(--orange); background: var(--orange-pale); }
+  .cat-btn.selected { border-color: var(--orange); background: var(--orange-pale); font-weight: 500; }
+  .cond-btn {
+    flex: 1; padding: 8px 4px; border: 1.5px solid var(--gray-200);
+    border-radius: 10px; background: white; font-size: 12px;
+    cursor: pointer; font-family: var(--font-body); color: var(--black);
+    transition: all 0.15s; line-height: 1.4;
+  }
+  .cond-btn:hover, .cond-btn.active {
+    border-color: var(--black); background: var(--black); color: white;
+  }
+  .cond-btn.active span { color: #aaa !important; }
+  .photo-add-btn {
+    aspect-ratio: 1; border: 1.5px dashed var(--gray-200);
+    border-radius: 12px; display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    font-size: 12px; color: var(--gray-600); cursor: pointer;
+    transition: all 0.2s; background: var(--gray-100);
+  }
+  .photo-add-btn:hover { border-color: var(--orange); color: var(--orange); }
+  .photo-thumb {
+    aspect-ratio: 1; border-radius: 12px; overflow: hidden;
+    position: relative; background: var(--gray-200);
+  }
+  .photo-thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .photo-thumb .photo-del {
+    position: absolute; top: 4px; right: 4px;
+    width: 20px; height: 20px; border-radius: 50%;
+    background: rgba(0,0,0,0.6); color: white; border: none;
+    font-size: 12px; cursor: pointer; display: flex;
+    align-items: center; justify-content: center; line-height: 1;
+  }
+  .photo-thumb .photo-main-badge {
+    position: absolute; bottom: 4px; left: 4px;
+    font-size: 9px; background: var(--orange); color: white;
+    padding: 2px 6px; border-radius: 4px; font-weight: 500;
+  }
+  .modal-overlay {
+    display: none; position: fixed; inset: 0; z-index: 1000;
+    background: rgba(14,13,11,0.7); backdrop-filter: blur(4px);
+    align-items: center; justify-content: center; padding: 20px;
+  }
+  .modal-overlay.open { display: flex; animation: fadeIn 0.2s ease; }
+  @keyframes fadeIn { from{opacity:0} to{opacity:1} }
+  @media (max-width: 600px) {
+    .modal { animation: slideUp 0.3s ease; }
+    @keyframes slideUp { from{transform:translateY(60px);opacity:0} to{transform:translateY(0);opacity:1} }
+  }
+  .modal {
+    background: var(--white); border-radius: 24px;
+    padding: 40px; width: 100%; max-width: 480px;
+    max-height: 90vh; overflow-y: auto;
+    position: relative;
+  }
+  .modal-close {
+    position: absolute; top: 16px; right: 16px;
+    width: 32px; height: 32px; border-radius: 50%;
+    background: var(--gray-100); border: none; cursor: pointer; font-size: 18px;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gray-600);
+  }
+  .modal h2 { font-family: var(--font-display); font-size: 32px; letter-spacing: 1px; margin-bottom: 8px; }
+  .modal-sub { font-size: 14px; color: var(--gray-600); margin-bottom: 28px; }
+  .form-group { margin-bottom: 16px; }
+  .form-label { font-size: 13px; font-weight: 500; margin-bottom: 6px; display: block; color: var(--gray-800); }
+  .form-input, .form-select, .form-textarea {
+    width: 100%; padding: 11px 14px;
+    border: 1.5px solid var(--gray-200); border-radius: 10px;
+    font-size: 14px; font-family: var(--font-body);
+    background: white; color: var(--black);
+    transition: border-color 0.2s; outline: none;
+  }
+  .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--orange); }
+  .form-textarea { height: 90px; resize: none; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .btn-submit {
+    width: 100%; padding: 14px;
+    background: var(--orange); color: white; border: none;
+    border-radius: 100px; font-size: 15px; font-weight: 500;
+    cursor: pointer; margin-top: 8px; font-family: var(--font-body);
+    transition: background 0.2s;
+  }
+  .btn-submit:hover { background: var(--orange-dark); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--black); color: #666;
+    padding: 48px 5%; display: grid;
+    grid-template-columns: 1fr auto; align-items: center; gap: 40px;
+  }
+  .footer-logo { font-family: var(--font-display); font-size: 28px; color: #444; letter-spacing: 2px; }
+  .footer-logo span { color: var(--orange); }
+  .footer-copy { font-size: 12px; margin-top: 8px; }
+  .footer-links { display: flex; gap: 24px; }
+  .footer-links a { color: #555; font-size: 13px; text-decoration: none; transition: color 0.2s; }
+  .footer-links a:hover { color: white; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; min-height: auto; padding: 60px 5% 40px; }
+    .hero-visual { display: none; }
+    .cat-grid { grid-template-columns: repeat(2, 1fr); }
+    .cat-card:nth-child(3n) { border-right: 1px solid var(--gray-200); }
+    .cat-card:nth-child(even) { border-right: none; }
+    .steps { grid-template-columns: 1fr 1fr; }
+    .step { border-right: none; border-bottom: 1px solid #222; }
+    .register-cta { grid-template-columns: 1fr; }
+    footer { grid-template-columns: 1fr; }
+    .footer-links { flex-wrap: wrap; gap: 16px; }
+    .listing-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 600px) {
+    /* 네비 */
+    .nav-links { display: none; }
+    .nav-cta-mobile {
+      display: inline-flex !important;
+      align-items: center;
+      background: var(--black);
+      color: var(--white) !important;
+      padding: 7px 16px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+    }
+
+    /* 히어로 */
+    .hero { padding: 40px 5% 32px; }
+    .hero-title { font-size: 56px; }
+    .hero-sub { font-size: 14px; }
+    .hero-actions { flex-direction: column; }
+    .hero-actions .btn-primary,
+    .hero-actions .btn-secondary { width: 100%; justify-content: center; }
+    .hero-stats { flex-direction: row; flex-wrap: wrap; gap: 20px; padding-top: 28px; }
+    .hero-eyebrow { font-size: 10px; }
+
+    /* 카테고리 */
+    .cat-grid { grid-template-columns: repeat(2, 1fr); }
+    .cat-card { padding: 20px 16px; }
+    .cat-emoji { font-size: 28px; }
+    .cat-name { font-size: 14px; }
+    .cat-sub { font-size: 11px; }
+
+    /* 검색 필터 */
+    .search-filters { flex-direction: column !important; }
+    .search-filters select,
+    .search-filters > div { width: 100% !important; flex: none !important; }
+    .search-filters select { min-width: unset !important; }
+
+    /* 정렬탭 */
+    .filter-tabs { flex-wrap: wrap; gap: 6px; }
+    .filter-tab { font-size: 12px; padding: 6px 12px; }
+
+    /* 매물 그리드 */
+    .listing-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .listing-img { height: 140px; font-size: 40px; }
+    .listing-name { font-size: 13px; }
+    .listing-price { font-size: 15px; }
+
+    /* 이용방법 */
+    .steps { grid-template-columns: 1fr; }
+    .step { padding: 28px 24px; }
+    .step-num { font-size: 52px; }
+
+    /* CTA */
+    .register-cta { padding: 48px 5%; text-align: center; }
+    .cta-title { font-size: 32px; }
+    .btn-white { width: 100%; }
+
+    /* 모달 */
+    .modal { padding: 24px 20px; border-radius: 20px 20px 0 0; }
+    .modal-overlay { align-items: flex-end; padding: 0; }
+    .form-row { grid-template-columns: 1fr; }
+
+    /* 상세모달 */
+    #modal-detail .modal { border-radius: 20px 20px 0 0; }
+    #detail-img { height: 200px !important; }
+
+    /* 섹션 패딩 */
+    section { padding: 48px 5%; }
+    .section-title { font-size: 32px; }
+
+    /* 푸터 */
+    footer { padding: 32px 5%; gap: 20px; }
+    .footer-links { gap: 12px; }
+    .footer-links a { font-size: 12px; }
+  }
+
+  @media (max-width: 380px) {
+    .listing-grid { grid-template-columns: 1fr; }
+    .hero-title { font-size: 44px; }
+    .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="주 메뉴">
+  <div class="nav-logo">폐업<span>몰</span></div>
+  <div class="nav-links">
+    <a href="#categories">카테고리</a>
+    <a href="#listings">매물 보기</a>
+    <a href="#how">이용 방법</a>
+    <button class="safety-badge" onclick="openModal('safety')" aria-label="안전거래 안내">🔒 안전거래</button>
+    <button id="nav-login-btn" onclick="openModal('login')" style="background:none;border:1.5px solid var(--gray-200);padding:7px 16px;border-radius:100px;font-size:13px;cursor:pointer;font-family:var(--font-body);color:var(--black);transition:all 0.2s;" aria-label="로그인">로그인</button>
+    <a href="#" class="nav-cta" onclick="openModal('register')" aria-label="매물 등록">매물 등록</a>
+  </div>
+  <button class="nav-cta-mobile" style="display:none;" onclick="openModal('register')" aria-label="매물 등록">매물 등록</button>
+</nav>
+
+<!-- PWA 설치 배너 -->
+<div id="pwa-install-btn" style="display:none;align-items:center;justify-content:space-between;background:#0e0d0b;color:white;padding:10px 5%;gap:12px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:36px;height:36px;background:#e85c2a;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;">🔑</div>
+    <div>
+      <div style="font-size:13px;font-weight:500;">폐업몰 앱으로 설치하기</div>
+      <div style="font-size:11px;color:#888;">홈화면에 추가 · 앱처럼 사용</div>
+    </div>
+  </div>
+  <div style="display:flex;gap:8px;">
+    <button onclick="installPWA()" style="background:#e85c2a;color:white;border:none;padding:8px 16px;border-radius:100px;font-size:13px;font-weight:500;cursor:pointer;font-family:inherit;">설치</button>
+    <button onclick="document.getElementById('pwa-install-btn').style.display='none'" style="background:none;border:none;color:#666;font-size:18px;cursor:pointer;padding:0 4px;">✕</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" aria-label="히어로 섹션">
+  <div class="hero-content">
+    <div class="hero-eyebrow">국내 유일 폐업 집기 전문 플랫폼</div>
+    <h1 class="hero-title">
+      폐업해도<br>
+      <em>제값 받자</em>
+    </h1>
+    <p class="hero-sub">
+      고물상에 헐값으로 넘기지 마세요.<br>
+      <strong>폐업몰</strong>에서 필요한 사람한테 직접 파세요.<br>
+      업소용 냉장고부터 에스프레소 머신, 포스기까지.
+    </p>
+    <div class="hero-actions">
+      <button class="btn-primary" onclick="openModal('register')">
+        📋 무료 매물 등록
+      </button>
+      <a href="#listings" class="btn-secondary">
+        🔍 매물 구경하기
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">342<span>+</span></div>
+        <div class="stat-label">현재 매물</div>
+      </div>
+      <div>
+        <div class="stat-num">1,800<span>+</span></div>
+        <div class="stat-label">누적 거래</div>
+      </div>
+      <div>
+        <div class="stat-num">6<span>%</span></div>
+        <div class="stat-label">낮은 수수료</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="featured-card">
+      <div class="listing-img" style="background:#1a1916; height:240px;">
+        ☕
+      </div>
+      <div class="featured-body">
+        <span class="tag-badge">오늘 신규</span>
+        <div class="featured-title">La Marzocco GB5 에스프레소 머신</div>
+        <div class="featured-price">₩ 3,200,000</div>
+        <div class="featured-meta">서울 마포구 · 3년 사용 · 상태 양호</div>
+      </div>
+    </div>
+    <div class="mini-cards">
+      <div class="mini-card">
+        <div class="mini-card-emoji">🧊</div>
+        <div class="mini-card-name">업소용 냉동고 4도어</div>
+        <div class="mini-card-price">₩ 850,000</div>
+      </div>
+      <div class="mini-card">
+        <div class="mini-card-emoji">💻</div>
+        <div class="mini-card-name">포스기 세트 (프린터 포함)</div>
+        <div class="mini-card-price">₩ 280,000</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee">
+    <div class="marquee-item">🍽️ 식당·음식점 <strong>142건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">☕ 카페·베이커리 <strong>87건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">🏭 공장·산업용 <strong>63건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">💻 사무·IT <strong>71건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">🏋️ 헬스·피트니스 <strong>48건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">🏥 병·의원 <strong>21건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">📚 학원·교육 <strong>38건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">✂️ 미용·뷰티 <strong>34건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">🎮 오락·유흥 <strong>29건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">💡 인테리어·기타 <strong>94건</strong></div><div class="marquee-dot"></div>
+    <!-- duplicate -->
+    <div class="marquee-item">🍽️ 식당·음식점 <strong>142건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">☕ 카페·베이커리 <strong>87건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">🏭 공장·산업용 <strong>63건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">💻 사무·IT <strong>71건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">🏋️ 헬스·피트니스 <strong>48건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">🏥 병·의원 <strong>21건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">📚 학원·교육 <strong>38건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">✂️ 미용·뷰티 <strong>34건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">🎮 오락·유흥 <strong>29건</strong></div><div class="marquee-dot"></div>
+    <div class="marquee-item">💡 인테리어·기타 <strong>94건</strong></div><div class="marquee-dot"></div>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section class="categories" id="categories" aria-label="업종 카테고리">
+  <div class="section-label">// 카테고리</div>
+  <div class="section-title">12개 업종<br>전부 취급합니다</div>
+  <div class="cat-grid">
+    <div class="cat-card" onclick="filterCategory('식당')">
+      <div class="cat-emoji">🍽️</div>
+      <div class="cat-name">식당·음식점</div>
+      <div class="cat-sub">냉장고, 가스레인지, 제빙기, 식기세척기, 테이블·의자</div>
+      <div class="cat-count">142건</div>
+    </div>
+    <div class="cat-card" onclick="filterCategory('카페')">
+      <div class="cat-emoji">☕</div>
+      <div class="cat-name">카페·베이커리</div>
+      <div class="cat-sub">에스프레소 머신, 그라인더, 쇼케이스, 오븐, 반죽기</div>
+      <div class="cat-count">87건</div>
+    </div>
+    <div class="cat-card" onclick="filterCategory('미용')">
+      <div class="cat-emoji">✂️</div>
+      <div class="cat-name">미용·뷰티</div>
+      <div class="cat-sub">미용 의자, 샴푸대, 피부관리 기기, 네일 테이블</div>
+      <div class="cat-count">34건</div>
+    </div>
+    <div class="cat-card" onclick="filterCategory('의류')">
+      <div class="cat-emoji">👕</div>
+      <div class="cat-name">의류·소매점</div>
+      <div class="cat-sub">행거, 마네킹, 진열장, 쇼케이스, 탈의실 부스</div>
+      <div class="cat-count">56건</div>
+    </div>
+    <div class="cat-card" onclick="filterCategory('헬스')">
+      <div class="cat-emoji">🏋️</div>
+      <div class="cat-name">헬스·피트니스</div>
+      <div class="cat-sub">런닝머신, 웨이트 기구, 사이클, 덤벨·바벨, 락커</div>
+      <div class="cat-count">48건</div>
+    </div>
+    <div class="cat-card" onclick="filterCategory('오락')">
+      <div class="cat-emoji">🎮</div>
+      <div class="cat-name">오락·유흥</div>
+      <div class="cat-sub">노래방 기기, PC방 컴퓨터, 당구대, 코인기계</div>
+      <div class="cat-count">29건</div>
+    </div>
+    <div class="cat-card" onclick="filterCategory('의료')">
+      <div class="cat-emoji">🏥</div>
+      <div class="cat-name">병·의원</div>
+      <div class="cat-sub">치과 유닛체어, 진료침대, 초음파·X-ray, 한방기기</div>
+      <div class="cat-count">21건</div>
+    </div>
+    <div class="cat-card" onclick="filterCategory('학원')">
+      <div class="cat-emoji">📚</div>
+      <div class="cat-name">학원·교육</div>
+      <div class="cat-sub">책상·의자 세트, 칠판, 빔프로젝터, 피아노, 독서실 책상</div>
+      <div class="cat-count">38건</div>
+    </div>
+    <div class="cat-card" onclick="filterCategory('세탁')">
+      <div class="cat-emoji">🧺</div>
+      <div class="cat-name">세탁·청소</div>
+      <div class="cat-sub">업소용 세탁기·건조기, 드라이클리닝 기계, 스팀기</div>
+      <div class="cat-count">17건</div>
+    </div>
+    <div class="cat-card" onclick="filterCategory('공장')">
+      <div class="cat-emoji">🏭</div>
+      <div class="cat-name">공장·산업용</div>
+      <div class="cat-sub">CNC기계, 프레스, 에어컴프레서, 지게차, 포장기계</div>
+      <div class="cat-count">63건</div>
+    </div>
+    <div class="cat-card" onclick="filterCategory('사무')">
+      <div class="cat-emoji">💻</div>
+      <div class="cat-name">사무·IT</div>
+      <div class="cat-sub">포스기, 키오스크, 복합기, 서버, 사무용 책상·의자</div>
+      <div class="cat-count">71건</div>
+    </div>
+    <div class="cat-card" onclick="filterCategory('인테리어')">
+      <div class="cat-emoji">💡</div>
+      <div class="cat-name">인테리어·기타</div>
+      <div class="cat-sub">네온사인, 간판, 에어컨, CCTV, 음향·스피커, 전광판</div>
+      <div class="cat-count">94건</div>
+    </div>
+  </div>
+</section>
+
+<!-- SEARCH BAR -->
+<section id="listings" style="padding-bottom:0">
+  <div class="section-label">// 매물 검색</div>
+  <div class="search-filters" style="display:flex;gap:12px;margin-bottom:20px;flex-wrap:wrap;">
+    <div style="flex:1;min-width:200px;position:relative;">
+      <input id="search-input" type="text" placeholder="🔍  냉장고, 에스프레소 머신, 포스기..." oninput="filterListings()"
+        style="width:100%;padding:13px 16px;border:1.5px solid var(--gray-200,#e8e6df);border-radius:100px;font-size:14px;font-family:inherit;outline:none;background:white;">
+    </div>
+    <select id="filter-region" onchange="filterListings()" style="padding:13px 20px;border:1.5px solid var(--gray-200,#e8e6df);border-radius:100px;font-size:14px;font-family:inherit;background:white;outline:none;cursor:pointer;">
+      <option value="">📍 전체 지역</option>
+      <option value="서울">서울</option>
+      <option value="경기">경기</option>
+      <option value="인천">인천</option>
+      <option value="부산">부산</option>
+      <option value="대구">대구</option>
+      <option value="지방">지방</option>
+    </select>
+    <select id="filter-cat" onchange="filterListings()" style="padding:13px 20px;border:1.5px solid var(--gray-200,#e8e6df);border-radius:100px;font-size:14px;font-family:inherit;background:white;outline:none;cursor:pointer;">
+      <option value="">📦 전체 카테고리</option>
+      <option value="식당">식당·음식점</option>
+      <option value="카페">카페·베이커리</option>
+      <option value="미용">미용·뷰티</option>
+      <option value="헬스">헬스·피트니스</option>
+      <option value="의료">병·의원</option>
+      <option value="학원">학원·교육</option>
+      <option value="공장">공장·산업용</option>
+      <option value="사무">사무·IT</option>
+    </select>
+    <select id="filter-price" onchange="filterListings()" style="padding:13px 20px;border:1.5px solid var(--gray-200,#e8e6df);border-radius:100px;font-size:14px;font-family:inherit;background:white;outline:none;cursor:pointer;">
+      <option value="">💰 전체 가격</option>
+      <option value="~10">10만원 이하</option>
+      <option value="~50">50만원 이하</option>
+      <option value="~100">100만원 이하</option>
+      <option value="~500">500만원 이하</option>
+      <option value="500~">500만원 이상</option>
+    </select>
+    <select id="filter-invoice" onchange="filterListings()" style="padding:13px 20px;border:1.5px solid var(--gray-200,#e8e6df);border-radius:100px;font-size:14px;font-family:inherit;background:white;outline:none;cursor:pointer;">
+      <option value="">🧾 증빙 전체</option>
+      <option value="세금계산서">📋 세금계산서</option>
+      <option value="현금영수증">🧾 현금영수증</option>
+    </select>
+  </div>
+
+  <!-- 정렬 탭 -->
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap;gap:8px;">
+    <div style="font-size:13px;color:var(--gray-600,#6b6960);" id="result-count">전체 <strong>6개</strong> 매물</div>
+    <div class="filter-tabs">
+      <button class="filter-tab active" onclick="sortListings(this,'최신')">최신순</button>
+      <button class="filter-tab" onclick="sortListings(this,'낮은가격')">낮은가격순</button>
+      <button class="filter-tab" onclick="sortListings(this,'높은가격')">높은가격순</button>
+      <button class="filter-tab" onclick="sortListings(this,'찜')">찜 많은순</button>
+    </div>
+  </div>
+
+  <div class="listing-grid" id="listingGrid"></div>
+  <div id="no-result" style="display:none;text-align:center;padding:60px 20px;color:var(--gray-600,#6b6960);">
+    <div style="font-size:40px;margin-bottom:12px;">🔍</div>
+    <div style="font-size:16px;font-weight:500;">검색 결과가 없어요</div>
+    <div style="font-size:13px;margin-top:6px;">다른 키워드나 필터를 시도해보세요</div>
+  </div>
+</section>
+
+<!-- 상세 페이지 모달 -->
+<div class="modal-overlay" id="modal-detail">
+  <div class="modal" style="max-width:600px;padding:0;overflow:hidden;">
+    <div id="detail-img" style="width:100%;height:260px;display:flex;align-items:center;justify-content:center;font-size:80px;position:relative;">
+      <button class="modal-close" onclick="closeModal('detail')" style="position:absolute;top:12px;right:12px;z-index:10;">✕</button>
+      <span id="detail-badge" class="listing-badge" style="position:absolute;top:12px;left:12px;font-size:12px;"></span>
+    </div>
+    <div style="padding:24px;">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px;">
+        <div id="detail-cat" style="font-size:12px;color:var(--gray-600,#6b6960);"></div>
+        <button id="detail-wish-btn" onclick="toggleWishDetail()" style="background:none;border:none;font-size:22px;cursor:pointer;line-height:1;">🤍</button>
+      </div>
+      <div id="detail-name" style="font-size:20px;font-weight:500;margin-bottom:8px;line-height:1.4;"></div>
+      <div id="detail-price" style="font-size:26px;font-weight:700;color:#0e0d0b;margin-bottom:4px;font-family:monospace;"></div>
+      <div id="detail-orig" style="font-size:13px;color:#bbb;text-decoration:line-through;margin-bottom:16px;"></div>
+
+      <!-- 판매자 프로필 -->
+      <div style="display:flex;align-items:center;gap:12px;padding:14px;background:var(--gray-100,#f5f4f0);border-radius:12px;margin-bottom:16px;">
+        <div id="detail-avatar" style="width:42px;height:42px;border-radius:50%;background:#e85c2a;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:500;color:white;flex-shrink:0;"></div>
+        <div style="flex:1;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <span id="detail-seller" style="font-size:14px;font-weight:500;"></span>
+            <span id="detail-score" style="font-size:11px;background:#e8f5e9;color:#2e7d32;padding:2px 10px 2px 6px;border-radius:100px;font-weight:500;display:inline-flex;align-items:center;gap:4px;">
+              <svg width="13" height="13" viewBox="0 0 44 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;">
+                <circle cx="11" cy="12" r="9" stroke="#2e7d32" stroke-width="4"/>
+                <circle cx="11" cy="12" r="3.5" fill="#2e7d32"/>
+                <rect x="19" y="9.5" width="22" height="5" rx="2.5" fill="#2e7d32"/>
+                <rect x="30" y="14.5" width="4" height="6" rx="1.5" fill="#2e7d32"/>
+                <rect x="37" y="14.5" width="4" height="9" rx="1.5" fill="#2e7d32"/>
+              </svg>
+              <span id="detail-score-text"></span>
+            </span>
+          </div>
+          <div id="detail-seller-info" style="font-size:12px;color:var(--gray-600,#6b6960);margin-top:2px;"></div>
+        </div>
+        <div id="detail-trust" style="text-align:right;">
+          <div style="font-size:18px;">⭐</div>
+          <div id="detail-rating" style="font-size:12px;font-weight:500;"></div>
+        </div>
+      </div>
+
+      <div id="detail-desc" style="font-size:14px;color:var(--gray-600,#6b6960);line-height:1.7;margin-bottom:16px;padding:14px;background:white;border:1px solid var(--gray-200,#e8e6df);border-radius:10px;"></div>
+
+      <div style="display:flex;gap:8px;">
+        <div style="flex:1;">
+          <div style="font-size:11px;color:#aaa;margin-bottom:3px;">📍 위치</div>
+          <div id="detail-loc" style="font-size:13px;font-weight:500;"></div>
+        </div>
+        <div style="flex:1;">
+          <div style="font-size:11px;color:#aaa;margin-bottom:3px;">🕐 등록</div>
+          <div id="detail-time" style="font-size:13px;font-weight:500;"></div>
+        </div>
+        <div style="flex:1;">
+          <div style="font-size:11px;color:#aaa;margin-bottom:3px;">👁 조회</div>
+          <div id="detail-views" style="font-size:13px;font-weight:500;"></div>
+        </div>
+        <div style="flex:1;">
+          <div style="font-size:11px;color:#aaa;margin-bottom:3px;">🤍 찜</div>
+          <div id="detail-wishes" style="font-size:13px;font-weight:500;"></div>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:10px;margin-top:20px;">
+        <button id="detail-wish-full" onclick="toggleWishDetail()" style="flex:0 0 52px;height:52px;border:1.5px solid var(--gray-200,#e8e6df);border-radius:12px;background:white;font-size:22px;cursor:pointer;">🤍</button>
+        <button onclick="closeModal('detail');openModal('contact');" style="flex:1;height:52px;background:#e85c2a;color:white;border:none;border-radius:12px;font-size:15px;font-weight:500;cursor:pointer;font-family:inherit;">💬 채팅으로 문의하기</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="section-label" style="color:#555">// 이용 방법</div>
+  <div class="section-title">4단계로<br>끝납니다</div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">01</div>
+      <div class="step-title">매물 등록</div>
+      <div class="step-desc">사진 + 간단한 설명만 올리면 바로 등록 완료. 등록은 무료입니다.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">02</div>
+      <div class="step-title">구매자 연결</div>
+      <div class="step-desc">필요한 사람이 채팅으로 문의. 흥정도 여기서 다 해결.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">03</div>
+      <div class="step-title">직거래 or 택배</div>
+      <div class="step-desc">직거래 우선. 무거운 기기는 전문 이사팀 연계 옵션 제공.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">04</div>
+      <div class="step-title">수수료 정산</div>
+      <div class="step-desc">거래 완료 후 판매가의 6%만. 미거래 시 수수료 없음.</div>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTER CTA -->
+<div class="register-cta">
+  <div>
+    <div class="cta-title">지금 폐업 중이신가요?<br>집기 팔아드릴게요.</div>
+    <div class="cta-sub">고물상 X — 폐업몰 O. 10분이면 등록 완료.</div>
+  </div>
+  <button class="btn-white" onclick="openModal('register')">무료로 매물 등록 →</button>
+</div>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <div>
+    <div class="footer-logo">폐업<span>몰</span></div>
+    <div class="footer-copy">© 2025 폐업몰 · 폐업 집기 전문 직거래 플랫폼 · 판매 수수료 6%</div>
+  </div>
+  <div class="footer-links">
+    <a href="#">공지사항</a>
+    <a href="#">이용약관</a>
+    <a href="#">개인정보처리방침</a>
+    <a href="#">고객센터</a>
+  </div>
+</footer>
+
+<!-- MODAL: REGISTER -->
+<div class="modal-overlay" id="modal-register">
+  <div class="modal" style="max-width:520px;">
+    <button class="modal-close" onclick="closeModal('register')">✕</button>
+    <h2>매물 등록</h2>
+    <p class="modal-sub">등록비 무료 · 거래 성사 시 6% 수수료</p>
+
+    <!-- 단계 표시 -->
+    <div style="display:flex;gap:0;margin-bottom:24px;">
+      <div class="reg-step active" id="rstep-1">
+        <span class="reg-step-num">1</span>
+        <span class="reg-step-label">기본정보</span>
+      </div>
+      <div class="reg-step-line"></div>
+      <div class="reg-step" id="rstep-2">
+        <span class="reg-step-num">2</span>
+        <span class="reg-step-label">사진등록</span>
+      </div>
+      <div class="reg-step-line"></div>
+      <div class="reg-step" id="rstep-3">
+        <span class="reg-step-num">3</span>
+        <span class="reg-step-label">판매정보</span>
+      </div>
+    </div>
+
+    <!-- STEP 1: 기본정보 -->
+    <div id="reg-page-1">
+      <div class="form-group">
+        <label class="form-label">업종 카테고리 <span style="color:#e85c2a;">*</span></label>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;" id="cat-selector">
+          <button type="button" class="cat-btn" onclick="selectCat(this,'식당·음식점')">🍽️<br><span>식당·음식점</span></button>
+          <button type="button" class="cat-btn" onclick="selectCat(this,'카페·베이커리')">☕<br><span>카페·베이커리</span></button>
+          <button type="button" class="cat-btn" onclick="selectCat(this,'미용·뷰티')">✂️<br><span>미용·뷰티</span></button>
+          <button type="button" class="cat-btn" onclick="selectCat(this,'의류·소매점')">👕<br><span>의류·소매점</span></button>
+          <button type="button" class="cat-btn" onclick="selectCat(this,'헬스·피트니스')">🏋️<br><span>헬스·피트니스</span></button>
+          <button type="button" class="cat-btn" onclick="selectCat(this,'오락·유흥')">🎮<br><span>오락·유흥</span></button>
+          <button type="button" class="cat-btn" onclick="selectCat(this,'병·의원')">🏥<br><span>병·의원</span></button>
+          <button type="button" class="cat-btn" onclick="selectCat(this,'학원·교육')">📚<br><span>학원·교육</span></button>
+          <button type="button" class="cat-btn" onclick="selectCat(this,'세탁·청소')">🧺<br><span>세탁·청소</span></button>
+          <button type="button" class="cat-btn" onclick="selectCat(this,'공장·산업용')">🏭<br><span>공장·산업용</span></button>
+          <button type="button" class="cat-btn" onclick="selectCat(this,'사무·IT')">💻<br><span>사무·IT</span></button>
+          <button type="button" class="cat-btn" onclick="selectCat(this,'인테리어·기타')">💡<br><span>인테리어·기타</span></button>
+        </div>
+        <input type="hidden" id="reg-cat" value="">
+      </div>
+      <div class="form-group" style="margin-top:16px;">
+        <label class="form-label">상품명 <span style="color:#e85c2a;">*</span></label>
+        <input class="form-input" id="reg-name" type="text" placeholder="예: 삼성 업소용 냉장고 600L 스테인리스" maxlength="50">
+        <div style="text-align:right;font-size:11px;color:#aaa;margin-top:4px;" id="reg-name-count">0 / 50</div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">상품 상태</label>
+        <div style="display:flex;gap:8px;">
+          <button type="button" class="cond-btn active" onclick="selectCond(this,'S급')">S급 <span style="font-size:10px;color:#888;">거의 새것</span></button>
+          <button type="button" class="cond-btn" onclick="selectCond(this,'A급')">A급 <span style="font-size:10px;color:#888;">상태 좋음</span></button>
+          <button type="button" class="cond-btn" onclick="selectCond(this,'B급')">B급 <span style="font-size:10px;color:#888;">사용감 있음</span></button>
+          <button type="button" class="cond-btn" onclick="selectCond(this,'C급')">C급 <span style="font-size:10px;color:#888;">기능만 정상</span></button>
+        </div>
+        <input type="hidden" id="reg-cond" value="S급">
+      </div>
+      <button class="btn-submit" onclick="regNext(1)">다음 단계 →</button>
+    </div>
+
+    <!-- STEP 2: 사진등록 -->
+    <div id="reg-page-2" style="display:none;">
+      <div class="form-group">
+        <label class="form-label">사진 등록 <span style="font-size:11px;color:#aaa;">(최대 5장 · 첫 번째 사진이 대표사진)</span></label>
+        <div id="photo-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:10px;">
+          <label class="photo-add-btn" for="photo-input" id="photo-add-label">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="margin-bottom:6px;">
+              <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M7 5l1.5-2h7L17 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            사진 추가
+          </label>
+          <input type="file" id="photo-input" accept="image/*" multiple style="display:none;" onchange="handlePhotos(this)">
+        </div>
+        <div style="font-size:11px;color:#aaa;line-height:1.6;">
+          💡 밝고 선명한 사진일수록 빨리 팔려요<br>
+          💡 여러 각도, 결함 부위도 솔직하게 찍으세요
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:16px;">
+        <button class="btn-submit" style="background:var(--gray-100,#f5f4f0);color:var(--black);flex:0 0 80px;" onclick="regPrev(2)">← 이전</button>
+        <button class="btn-submit" style="flex:1;" onclick="regNext(2)">다음 단계 →</button>
+      </div>
+    </div>
+
+    <!-- STEP 3: 판매정보 -->
+    <div id="reg-page-3" style="display:none;">
+      <div class="form-group">
+        <label class="form-label">희망 판매가 <span style="color:#e85c2a;">*</span></label>
+        <div style="position:relative;">
+          <span style="position:absolute;left:14px;top:50%;transform:translateY(-50%);font-weight:500;color:#888;">₩</span>
+          <input class="form-input" id="reg-price" type="text" placeholder="0" style="padding-left:28px;"
+            oninput="formatPrice(this)">
+        </div>
+        <div id="reg-price-hint" style="font-size:12px;color:var(--orange,#e85c2a);margin-top:5px;font-weight:500;display:none;"></div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">거래 방식</label>
+        <div style="display:flex;gap:8px;">
+          <button type="button" class="cond-btn active" onclick="selectTrade(this,'직거래')">🤝 직거래</button>
+          <button type="button" class="cond-btn" onclick="selectTrade(this,'택배')">📦 택배</button>
+          <button type="button" class="cond-btn" onclick="selectTrade(this,'둘 다')">✅ 둘 다</button>
+        </div>
+        <input type="hidden" id="reg-trade" value="직거래">
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">지역 <span style="color:#e85c2a;">*</span></label>
+          <input class="form-input" id="reg-loc" type="text" placeholder="예: 서울 마포구">
+        </div>
+        <div class="form-group">
+          <label class="form-label">연락처 <span style="color:#e85c2a;">*</span></label>
+          <input class="form-input" id="reg-phone" type="tel" placeholder="010-0000-0000"
+            oninput="autoHyphen(this)">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">상세 설명</label>
+        <textarea class="form-textarea" id="reg-desc" style="height:100px;" placeholder="구매 시기, 사용 기간, 결함 여부 등 자세히 적을수록 빨리 팔려요" maxlength="500"></textarea>
+        <div style="text-align:right;font-size:11px;color:#aaa;margin-top:4px;" id="reg-desc-count">0 / 500</div>
+      </div>
+
+      <!-- 세금계산서 / 현금영수증 -->
+      <div class="form-group">
+        <label class="form-label">증빙서류 발급 가능 여부</label>
+        <div style="display:flex;gap:8px;margin-bottom:10px;">
+          <button type="button" class="cond-btn" onclick="selectInvoice(this,'세금계산서')" id="inv-btn-tax">📋 세금계산서</button>
+          <button type="button" class="cond-btn" onclick="selectInvoice(this,'현금영수증')" id="inv-btn-cash">🧾 현금영수증</button>
+          <button type="button" class="cond-btn active" onclick="selectInvoice(this,'없음')" id="inv-btn-none">✕ 해당없음</button>
+        </div>
+        <input type="hidden" id="reg-invoice" value="없음">
+
+        <!-- 사업자번호 입력 (세금계산서 선택 시 표시) -->
+        <div id="biz-num-wrap" style="display:none;">
+          <div style="background:#fdf0ea;border-radius:10px;padding:12px 14px;margin-bottom:8px;">
+            <div style="font-size:12px;color:#c44a1f;font-weight:500;margin-bottom:4px;">📋 세금계산서 발급 안내</div>
+            <div style="font-size:11px;color:#c44a1f;line-height:1.6;">사업자등록번호를 입력하면 매물에 <strong>세금계산서 가능</strong> 배지가 표시돼요.<br>구매자가 사업자 구매자에게 거래 완료 후 자동 발행됩니다.</div>
+          </div>
+          <input class="form-input" id="reg-biznum" type="text" placeholder="사업자등록번호 (예: 123-45-67890)"
+            oninput="autoBizNum(this)">
+        </div>
+
+        <!-- 현금영수증 안내 (현금영수증 선택 시 표시) -->
+        <div id="cash-receipt-wrap" style="display:none;">
+          <div style="background:#e8f5e9;border-radius:10px;padding:12px 14px;">
+            <div style="font-size:12px;color:#2e7d32;font-weight:500;margin-bottom:4px;">🧾 현금영수증 발급 안내</div>
+            <div style="font-size:11px;color:#2e7d32;line-height:1.6;">구매자가 결제 시 현금영수증 발행을 요청할 수 있어요.<br>개인 판매자도 발급 가능합니다.</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:8px;">
+        <button class="btn-submit" style="background:var(--gray-100,#f5f4f0);color:var(--black);flex:0 0 80px;" onclick="regPrev(3)">← 이전</button>
+        <button class="btn-submit" style="flex:1;" onclick="submitReg()">📋 무료 등록하기</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- MODAL: CONTACT (채팅) -->
+<div class="modal-overlay" id="modal-contact">
+  <div class="modal" style="max-width:520px">
+    <button class="modal-close" onclick="closeModal('contact')">✕</button>
+    <h2>안전 채팅</h2>
+    <p class="modal-sub" style="display:flex;align-items:center;gap:6px;">
+      <span style="background:#e8f5e9;color:#2e7d32;font-size:11px;padding:3px 10px;border-radius:100px;font-weight:500;">🔒 안전거래 보호중</span>
+      거래 완료 전까지 연락처는 자동으로 보호됩니다
+    </p>
+
+    <!-- 채팅 메시지 영역 -->
+    <div id="chat-messages" style="
+      background:var(--gray-100,#f5f4f0);
+      border-radius:12px;
+      padding:16px;
+      height:260px;
+      overflow-y:auto;
+      margin-bottom:12px;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+    ">
+      <div style="text-align:center;font-size:11px;color:#aaa;margin-bottom:4px;">2025.01.15 오후 3:22</div>
+      <div style="display:flex;gap:8px;align-items:flex-start;">
+        <div style="width:30px;height:30px;border-radius:50%;background:#e85c2a;display:flex;align-items:center;justify-content:center;font-size:11px;color:white;font-weight:500;flex-shrink:0;">판</div>
+        <div>
+          <div style="font-size:11px;color:#aaa;margin-bottom:3px;">판매자</div>
+          <div style="background:white;border-radius:0 10px 10px 10px;padding:10px 14px;font-size:13px;max-width:260px;line-height:1.5;">안녕하세요! 냉장고 문의 주셔서 감사합니다. 상태 아주 좋습니다 👍</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:flex-start;flex-direction:row-reverse;">
+        <div style="width:30px;height:30px;border-radius:50%;background:#0e0d0b;display:flex;align-items:center;justify-content:center;font-size:11px;color:white;font-weight:500;flex-shrink:0;">나</div>
+        <div style="text-align:right;">
+          <div style="font-size:11px;color:#aaa;margin-bottom:3px;">나</div>
+          <div style="background:#0e0d0b;color:white;border-radius:10px 0 10px 10px;padding:10px 14px;font-size:13px;max-width:260px;line-height:1.5;display:inline-block;">직거래 가능한가요? 서울 마포 쪽입니다</div>
+        </div>
+      </div>
+      <div id="masked-demo" style="display:flex;gap:8px;align-items:flex-start;">
+        <div style="width:30px;height:30px;border-radius:50%;background:#e85c2a;display:flex;align-items:center;justify-content:center;font-size:11px;color:white;font-weight:500;flex-shrink:0;">판</div>
+        <div>
+          <div style="font-size:11px;color:#aaa;margin-bottom:3px;">판매자</div>
+          <div style="background:white;border-radius:0 10px 10px 10px;padding:10px 14px;font-size:13px;max-width:260px;line-height:1.5;">
+            네 직거래 가능합니다! 연락처는
+            <span style="background:#fff3cd;padding:1px 6px;border-radius:4px;font-family:monospace;font-size:12px;">010-****-****</span>
+            <span style="font-size:10px;color:#e85c2a;margin-left:4px;">🔒 거래완료 후 공개</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 경고 배너 (숨김 상태) -->
+    <div id="link-warning" style="display:none;background:#fff3cd;border:1px solid #ffc107;border-radius:8px;padding:10px 14px;margin-bottom:10px;font-size:12px;color:#856404;line-height:1.5;">
+      ⚠️ 외부 링크/연락처가 감지되었습니다.<br>
+      플랫폼 외부 거래는 <strong>안전거래 보호를 받을 수 없어요.</strong> 채팅 내에서만 소통해주세요.
+    </div>
+
+    <!-- 마스킹 알림 (숨김 상태) -->
+    <div id="mask-warning" style="display:none;background:#fdf0ea;border:1px solid #e85c2a;border-radius:8px;padding:10px 14px;margin-bottom:10px;font-size:12px;color:#c44a1f;line-height:1.5;">
+      🔒 연락처가 자동으로 보호되었습니다. 거래 완료 후 상대방에게 공개됩니다.
+    </div>
+
+    <!-- 입력창 -->
+    <div style="display:flex;gap:8px;align-items:flex-end;">
+      <textarea id="chat-input" class="form-textarea" style="height:60px;flex:1;resize:none;" placeholder="메시지를 입력하세요... (연락처 입력 시 자동 보호됩니다)"></textarea>
+      <button onclick="sendChat()" style="background:var(--orange,#e85c2a);color:white;border:none;border-radius:10px;padding:0 18px;height:60px;font-size:14px;cursor:pointer;font-weight:500;white-space:nowrap;">전송</button>
+    </div>
+
+    <div style="margin-top:14px;padding-top:14px;border-top:1px solid var(--gray-200,#e8e6df);display:flex;gap:8px;">
+      <button onclick="confirmDeal()" style="flex:1;background:#e8f5e9;color:#2e7d32;border:1px solid #c8e6c9;border-radius:100px;padding:11px;font-size:13px;font-weight:500;cursor:pointer;">✅ 거래 완료 (연락처 공개)</button>
+      <button onclick="closeModal('contact')" style="background:var(--gray-100,#f5f4f0);color:#666;border:none;border-radius:100px;padding:11px 18px;font-size:13px;cursor:pointer;">닫기</button>
+    </div>
+  </div>
+</div>
+
+<!-- 외부거래 경고 모달 -->
+<div class="modal-overlay" id="modal-external">
+  <div class="modal" style="max-width:380px;text-align:center;">
+    <div style="font-size:40px;margin-bottom:16px;">⚠️</div>
+    <h2 style="font-size:22px;margin-bottom:8px;">외부 거래 감지</h2>
+    <p style="font-size:14px;color:#666;line-height:1.7;margin-bottom:24px;">
+      플랫폼 외부에서 거래하면<br>
+      <strong style="color:#e85c2a;">사기 피해 보상을 받을 수 없어요.</strong><br><br>
+      안전거래를 이용하면 거래 완료 전까지<br>결제금이 안전하게 보호됩니다.
+    </p>
+    <div style="display:flex;gap:8px;">
+      <button onclick="closeModal('external')" style="flex:1;background:#0e0d0b;color:white;border:none;border-radius:100px;padding:13px;font-size:14px;font-weight:500;cursor:pointer;">안전거래 이용하기</button>
+      <button onclick="closeModal('external')" style="background:var(--gray-100,#f5f4f0);color:#666;border:none;border-radius:100px;padding:13px 16px;font-size:13px;cursor:pointer;">닫기</button>
+    </div>
+  </div>
+</div>
+
+<!-- 거래완료 모달 -->
+<div class="modal-overlay" id="modal-deal">
+  <div class="modal" style="max-width:380px;text-align:center;">
+    <div style="font-size:40px;margin-bottom:16px;">🎉</div>
+    <h2 style="font-size:22px;margin-bottom:8px;">거래가 완료되었어요!</h2>
+    <p style="font-size:14px;color:#666;line-height:1.7;margin-bottom:8px;">판매자 연락처가 공개되었습니다.</p>
+    <div style="background:#f5f4f0;border-radius:10px;padding:14px;margin-bottom:20px;font-family:monospace;font-size:16px;font-weight:500;letter-spacing:1px;">
+      010-1234-5678
+    </div>
+    <p style="font-size:12px;color:#aaa;margin-bottom:20px;">수수료 6%가 정상 처리되었습니다. 감사합니다!</p>
+    <button onclick="closeModal('deal');closeModal('contact');openModal('review');" style="width:100%;background:#0e0d0b;color:white;border:none;border-radius:100px;padding:13px;font-size:14px;font-weight:500;cursor:pointer;font-family:inherit;">거래 후기 남기기 →</button>
+    <button onclick="closeModal('deal');closeModal('contact');" style="width:100%;background:none;border:none;color:#aaa;font-size:13px;margin-top:10px;cursor:pointer;font-family:inherit;">나중에 하기</button>
+  </div>
+</div>
+
+<!-- ── 거래 후기 모달 ── -->
+<div class="modal-overlay" id="modal-review" role="dialog" aria-modal="true" aria-labelledby="review-title">
+  <div class="modal" style="max-width:420px;">
+    <button class="modal-close" onclick="closeModal('review')" aria-label="닫기">✕</button>
+    <h2 id="review-title">거래 후기</h2>
+    <p class="modal-sub">솔직한 후기가 다음 거래자에게 큰 도움이 돼요</p>
+    <div style="text-align:center;margin-bottom:20px;">
+      <div style="font-size:13px;color:#888;margin-bottom:10px;">판매자는 어떠셨나요?</div>
+      <div id="star-wrap" style="display:flex;justify-content:center;gap:8px;">
+        <button class="star-btn" onclick="setStar(1)" aria-label="별점 1점">★</button>
+        <button class="star-btn" onclick="setStar(2)" aria-label="별점 2점">★</button>
+        <button class="star-btn" onclick="setStar(3)" aria-label="별점 3점">★</button>
+        <button class="star-btn" onclick="setStar(4)" aria-label="별점 4점">★</button>
+        <button class="star-btn" onclick="setStar(5)" aria-label="별점 5점">★</button>
+      </div>
+      <div id="star-label" style="font-size:13px;color:#888;margin-top:8px;">별점을 선택해주세요</div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;" id="review-tags">
+      <button class="review-tag" onclick="toggleTag(this)">🤝 친절했어요</button>
+      <button class="review-tag" onclick="toggleTag(this)">📦 설명 그대로예요</button>
+      <button class="review-tag" onclick="toggleTag(this)">⚡ 응답이 빨라요</button>
+      <button class="review-tag" onclick="toggleTag(this)">💰 가격이 합리적</button>
+      <button class="review-tag" onclick="toggleTag(this)">🔧 상태 양호해요</button>
+      <button class="review-tag" onclick="toggleTag(this)">📍 시간 약속 잘해요</button>
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="review-text">상세 후기 <span style="color:#aaa;font-weight:400;">(선택)</span></label>
+      <textarea class="form-textarea" id="review-text" placeholder="거래 경험을 자세히 알려주세요" maxlength="200"></textarea>
+    </div>
+    <button class="btn-submit" onclick="submitReview()" aria-label="후기 등록하기">후기 등록하기</button>
+  </div>
+</div>
+
+<!-- ── 로그인 모달 ── -->
+<div class="modal-overlay" id="modal-login" role="dialog" aria-modal="true" aria-labelledby="login-title">
+  <div class="modal" style="max-width:400px;">
+    <button class="modal-close" onclick="closeModal('login')" aria-label="닫기">✕</button>
+    <div style="text-align:center;margin-bottom:24px;">
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:32px;letter-spacing:2px;">폐업<span style="color:#e85c2a;">몰</span></div>
+      <div style="font-size:14px;color:#888;margin-top:6px;">로그인 후 매물 등록·찜하기가 가능해요</div>
+    </div>
+    <div id="login-form">
+      <div class="form-group">
+        <label class="form-label" for="login-email">이메일</label>
+        <input class="form-input" id="login-email" type="email" placeholder="example@email.com" autocomplete="email">
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="login-pw">비밀번호</label>
+        <input class="form-input" id="login-pw" type="password" placeholder="비밀번호 입력" autocomplete="current-password">
+      </div>
+      <button class="btn-submit" onclick="doLogin()" aria-label="로그인">로그인</button>
+      <div style="display:flex;align-items:center;gap:12px;margin:16px 0;">
+        <div style="flex:1;height:1px;background:var(--gray-200,#e8e6df);"></div>
+        <span style="font-size:12px;color:#aaa;">또는</span>
+        <div style="flex:1;height:1px;background:var(--gray-200,#e8e6df);"></div>
+      </div>
+      <button onclick="socialLogin('kakao')" style="width:100%;padding:13px;background:#fee500;color:#000;border:none;border-radius:100px;font-size:14px;font-weight:500;cursor:pointer;font-family:inherit;margin-bottom:8px;" aria-label="카카오로 로그인">카카오로 로그인</button>
+      <button onclick="socialLogin('naver')" style="width:100%;padding:13px;background:#03c75a;color:white;border:none;border-radius:100px;font-size:14px;font-weight:500;cursor:pointer;font-family:inherit;" aria-label="네이버로 로그인">네이버로 로그인</button>
+      <div style="text-align:center;margin-top:16px;font-size:13px;color:#888;">
+        계정이 없으신가요? <button onclick="showSignup()" style="background:none;border:none;color:#e85c2a;font-weight:500;cursor:pointer;font-family:inherit;font-size:13px;">회원가입</button>
+      </div>
+    </div>
+    <div id="signup-form" style="display:none;">
+      <div class="form-group">
+        <label class="form-label" for="signup-name">닉네임</label>
+        <input class="form-input" id="signup-name" type="text" placeholder="사용할 닉네임 (예: 서울사장)" maxlength="10">
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="signup-email">이메일</label>
+        <input class="form-input" id="signup-email" type="email" placeholder="example@email.com" autocomplete="email">
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="signup-pw">비밀번호</label>
+        <input class="form-input" id="signup-pw" type="password" placeholder="8자 이상" autocomplete="new-password">
+      </div>
+      <button class="btn-submit" onclick="doSignup()" aria-label="회원가입">회원가입</button>
+      <div style="text-align:center;margin-top:12px;font-size:13px;color:#888;">
+        <button onclick="showLogin()" style="background:none;border:none;color:#e85c2a;font-weight:500;cursor:pointer;font-family:inherit;font-size:13px;">← 로그인으로 돌아가기</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 마이페이지 모달 ── -->
+<div class="modal-overlay" id="modal-mypage" role="dialog" aria-modal="true" aria-labelledby="mypage-title">
+  <div class="modal" style="max-width:440px;">
+    <button class="modal-close" onclick="closeModal('mypage')" aria-label="닫기">✕</button>
+    <div style="display:flex;align-items:center;gap:14px;margin-bottom:24px;">
+      <div style="width:52px;height:52px;border-radius:50%;background:#e85c2a;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:500;color:white;" id="my-avatar">사</div>
+      <div>
+        <div style="font-size:17px;font-weight:500;" id="my-name">서울사장</div>
+        <div style="display:flex;align-items:center;gap:6px;margin-top:3px;">
+          <svg width="13" height="13" viewBox="0 0 44 24" fill="none">
+            <circle cx="11" cy="12" r="9" stroke="#e85c2a" stroke-width="4"/>
+            <circle cx="11" cy="12" r="3.5" fill="#e85c2a"/>
+            <rect x="19" y="9.5" width="22" height="5" rx="2.5" fill="#e85c2a"/>
+            <rect x="30" y="14.5" width="4" height="6" rx="1.5" fill="#e85c2a"/>
+            <rect x="37" y="14.5" width="4" height="9" rx="1.5" fill="#e85c2a"/>
+          </svg>
+          <span style="font-size:12px;color:#888;" id="my-score">열쇠 0개</span>
+        </div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px;">
+      <div style="background:#f5f4f0;border-radius:12px;padding:16px;text-align:center;">
+        <div style="font-size:22px;font-weight:500;" id="my-sell-count">0</div>
+        <div style="font-size:11px;color:#888;margin-top:3px;">판매중</div>
+      </div>
+      <div style="background:#f5f4f0;border-radius:12px;padding:16px;text-align:center;">
+        <div style="font-size:22px;font-weight:500;" id="my-done-count">0</div>
+        <div style="font-size:11px;color:#888;margin-top:3px;">거래완료</div>
+      </div>
+      <div style="background:#f5f4f0;border-radius:12px;padding:16px;text-align:center;">
+        <div style="font-size:22px;font-weight:500;" id="my-wish-count">0</div>
+        <div style="font-size:11px;color:#888;margin-top:3px;">찜목록</div>
+      </div>
+    </div>
+    <div style="border-top:1px solid #e8e6df;padding-top:16px;display:flex;flex-direction:column;gap:4px;">
+      <button onclick="myPageTab('selling')" class="mypage-menu" aria-label="내 판매 매물 보기">📋 내 판매 매물</button>
+      <button onclick="myPageTab('wish')" class="mypage-menu" aria-label="찜 목록 보기">🤍 찜 목록 <span id="wish-badge" style="background:#e85c2a;color:white;font-size:10px;padding:1px 6px;border-radius:100px;margin-left:4px;">0</span></button>
+      <button onclick="myPageTab('reviews')" class="mypage-menu" aria-label="받은 후기 보기">⭐ 받은 후기</button>
+      <button onclick="myPageTab('settings')" class="mypage-menu" aria-label="계정 설정">⚙️ 계정 설정</button>
+      <button onclick="doLogout()" class="mypage-menu" style="color:#aaa;" aria-label="로그아웃">로그아웃</button>
+    </div>
+  </div>
+</div>
+
+<!-- ── 안전거래 안내 모달 ── -->
+<div class="modal-overlay" id="modal-safety" role="dialog" aria-modal="true" aria-labelledby="safety-title">
+  <div class="modal" style="max-width:400px;text-align:center;">
+    <button class="modal-close" onclick="closeModal('safety')" aria-label="닫기">✕</button>
+    <div style="width:64px;height:64px;background:#e8f5e9;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:28px;">🔒</div>
+    <h2 id="safety-title" style="font-size:20px;margin-bottom:8px;">폐업몰 안전거래</h2>
+    <p style="font-size:14px;color:#666;line-height:1.7;margin-bottom:20px;">구매자가 결제하면 돈이 <strong>폐업몰에 보관</strong>됩니다.<br>물건을 직접 확인 후 거래 완료 버튼을 누르면<br>판매자에게 대금이 지급돼요.</p>
+    <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:20px;text-align:left;">
+      <div style="display:flex;gap:12px;align-items:flex-start;padding:12px;background:#f5f4f0;border-radius:10px;">
+        <div style="font-size:20px;flex-shrink:0;">💰</div>
+        <div><div style="font-size:13px;font-weight:500;margin-bottom:2px;">결제금 안전 보관</div><div style="font-size:12px;color:#888;">거래 완료 전까지 폐업몰이 보관</div></div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:flex-start;padding:12px;background:#f5f4f0;border-radius:10px;">
+        <div style="font-size:20px;flex-shrink:0;">📋</div>
+        <div><div style="font-size:13px;font-weight:500;margin-bottom:2px;">세금계산서 자동 발행</div><div style="font-size:12px;color:#888;">사업자 간 거래 시 자동 처리</div></div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:flex-start;padding:12px;background:#f5f4f0;border-radius:10px;">
+        <div style="font-size:20px;flex-shrink:0;">🤝</div>
+        <div><div style="font-size:13px;font-weight:500;margin-bottom:2px;">분쟁 중재 서비스</div><div style="font-size:12px;color:#888;">문제 발생 시 폐업몰이 중재</div></div>
+      </div>
+    </div>
+    <button class="btn-submit" onclick="closeModal('safety')" aria-label="확인">확인했어요</button>
+  </div>
+</div>
+
+<script>
+function installPWA() {
+  if (deferredPrompt) {
+    deferredPrompt.prompt();
+    deferredPrompt.userChoice.then(result => {
+      if (result.outcome === 'accepted') {
+        document.getElementById('pwa-install-btn').style.display = 'none';
+      }
+      deferredPrompt = null;
+    });
+  }
+}
+
+function openModal(type) {
+  document.getElementById('modal-' + type).classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(type) {
+  document.getElementById('modal-' + type).classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.querySelectorAll('.modal-overlay').forEach(el => {
+  el.addEventListener('click', function(e) {
+    if (e.target === this) {
+      this.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  });
+});
+// ── 거래 후기 ────────────────────────────────
+let currentStar = 0;
+function setStar(n) {
+  currentStar = n;
+  const labels = ['','별로예요','아쉬워요','보통이에요','좋았어요','최고예요!'];
+  document.querySelectorAll('.star-btn').forEach((b,i) => {
+    b.classList.toggle('active', i < n);
+  });
+  document.getElementById('star-label').textContent = labels[n];
+}
+function toggleTag(el) { el.classList.toggle('active'); }
+function submitReview() {
+  if (!currentStar) { alert('별점을 선택해주세요'); return; }
+  closeModal('review');
+  const popup = document.createElement('div');
+  popup.style.cssText = 'position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#0e0d0b;color:white;padding:12px 24px;border-radius:100px;font-size:14px;z-index:9999;animation:slideUp 0.3s ease;';
+  popup.textContent = '⭐ 후기가 등록되었어요! 감사합니다';
+  document.body.appendChild(popup);
+  setTimeout(() => popup.remove(), 3000);
+  currentStar = 0;
+  document.getElementById('review-text').value = '';
+  document.querySelectorAll('.review-tag').forEach(t => t.classList.remove('active'));
+}
+
+// ── 로그인/회원가입 ──────────────────────────
+let isLoggedIn = false;
+let currentUser = null;
+
+function showSignup() {
+  document.getElementById('login-form').style.display = 'none';
+  document.getElementById('signup-form').style.display = 'block';
+}
+function showLogin() {
+  document.getElementById('signup-form').style.display = 'none';
+  document.getElementById('login-form').style.display = 'block';
+}
+function doLogin() {
+  const email = document.getElementById('login-email').value.trim();
+  const pw = document.getElementById('login-pw').value;
+  if (!email || !pw) { alert('이메일과 비밀번호를 입력해주세요'); return; }
+  // 실제 서버 연동 전 임시 처리
+  currentUser = { name: email.split('@')[0], initial: email[0].toUpperCase(), keys: 0, sells: 0, done: 0 };
+  isLoggedIn = true;
+  updateNavForLogin();
+  closeModal('login');
+}
+function doSignup() {
+  const name = document.getElementById('signup-name').value.trim();
+  const email = document.getElementById('signup-email').value.trim();
+  const pw = document.getElementById('signup-pw').value;
+  if (!name || !email || !pw) { alert('모든 항목을 입력해주세요'); return; }
+  if (pw.length < 8) { alert('비밀번호는 8자 이상이어야 해요'); return; }
+  currentUser = { name, initial: name[0], keys: 0, sells: 0, done: 0 };
+  isLoggedIn = true;
+  updateNavForLogin();
+  closeModal('login');
+}
+function socialLogin(provider) {
+  const names = { kakao: '카카오사장', naver: '네이버사장' };
+  currentUser = { name: names[provider], initial: names[provider][0], keys: 0, sells: 0, done: 0 };
+  isLoggedIn = true;
+  updateNavForLogin();
+  closeModal('login');
+}
+function doLogout() {
+  isLoggedIn = false; currentUser = null;
+  closeModal('mypage');
+  const btn = document.getElementById('nav-login-btn');
+  btn.textContent = '로그인';
+  btn.onclick = () => openModal('login');
+}
+function updateNavForLogin() {
+  if (!currentUser) return;
+  const btn = document.getElementById('nav-login-btn');
+  btn.textContent = currentUser.name;
+  btn.onclick = () => {
+    document.getElementById('my-avatar').textContent = currentUser.initial;
+    document.getElementById('my-name').textContent = currentUser.name;
+    document.getElementById('my-score').textContent = '열쇠 ' + currentUser.keys + '개';
+    document.getElementById('my-sell-count').textContent = currentUser.sells;
+    document.getElementById('my-done-count').textContent = currentUser.done;
+    document.getElementById('my-wish-count').textContent = wishList.size;
+    document.getElementById('wish-badge').textContent = wishList.size;
+    openModal('mypage');
+  };
+}
+function myPageTab(tab) {
+  const msgs = { selling:'내 판매 매물 기능은 서비스 준비 중이에요', wish:'찜한 매물 '+wishList.size+'개', reviews:'받은 후기 기능은 서비스 준비 중이에요', settings:'계정 설정 기능은 서비스 준비 중이에요' };
+  alert(msgs[tab] || '');
+}
+
+// ── 매물 등록 폼 ────────────────────────────
+let regPhotos = [];
+
+function selectCat(el, val) {
+  document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('selected'));
+  el.classList.add('selected');
+  document.getElementById('reg-cat').value = val;
+}
+
+function selectCond(el, val) {
+  document.querySelectorAll('.cond-btn').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('reg-cond').value = val;
+}
+
+function selectTrade(el, val) {
+  el.closest('div').querySelectorAll('.cond-btn').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('reg-trade').value = val;
+}
+
+function formatPrice(input) {
+  const raw = input.value.replace(/[^0-9]/g, '');
+  input.value = raw ? parseInt(raw).toLocaleString() : '';
+  const hint = document.getElementById('reg-price-hint');
+  if (raw) {
+    const val = parseInt(raw);
+    const labels = [
+      [500000000, '5억원'],
+      [100000000, '1억원'],
+      [10000000, '1,000만원'],
+      [1000000, '100만원'],
+      [100000, '10만원'],
+    ];
+    const label = labels.find(([min]) => val >= min);
+    hint.textContent = label ? '≈ ' + Math.floor(val / label[0]) + '×' + label[1] : '';
+    hint.style.display = label ? 'block' : 'none';
+  } else {
+    hint.style.display = 'none';
+  }
+}
+
+function autoBizNum(input) {
+  let v = input.value.replace(/[^0-9]/g, '');
+  if (v.length <= 3) input.value = v;
+  else if (v.length <= 5) input.value = v.slice(0,3) + '-' + v.slice(3);
+  else input.value = v.slice(0,3) + '-' + v.slice(3,5) + '-' + v.slice(5,10);
+}
+
+function selectInvoice(el, val) {
+  document.querySelectorAll('#inv-btn-tax,#inv-btn-cash,#inv-btn-none').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('reg-invoice').value = val;
+  document.getElementById('biz-num-wrap').style.display = val === '세금계산서' ? 'block' : 'none';
+  document.getElementById('cash-receipt-wrap').style.display = val === '현금영수증' ? 'block' : 'none';
+}
+
+function autoHyphen(input) {
+  let v = input.value.replace(/[^0-9]/g, '');
+  if (v.length <= 3) input.value = v;
+  else if (v.length <= 7) input.value = v.slice(0,3) + '-' + v.slice(3);
+  else if (v.length <= 11) input.value = v.slice(0,3) + '-' + v.slice(3,7) + '-' + v.slice(7);
+  else input.value = v.slice(0,3) + '-' + v.slice(3,7) + '-' + v.slice(7,11);
+}
+
+document.getElementById('reg-name') && document.getElementById('reg-name').addEventListener('input', function() {
+  document.getElementById('reg-name-count').textContent = this.value.length + ' / 50';
+});
+document.getElementById('reg-desc') && document.getElementById('reg-desc').addEventListener('input', function() {
+  document.getElementById('reg-desc-count').textContent = this.value.length + ' / 500';
+});
+
+function regNext(step) {
+  if (step === 1) {
+    if (!document.getElementById('reg-cat').value) {
+      alert('카테고리를 선택해주세요'); return;
+    }
+    if (!document.getElementById('reg-name').value.trim()) {
+      alert('상품명을 입력해주세요'); return;
+    }
+  }
+  if (step === 2) {
+    // 사진 없어도 진행 가능 (선택)
+  }
+  document.getElementById('reg-page-' + step).style.display = 'none';
+  document.getElementById('reg-page-' + (step+1)).style.display = 'block';
+  document.getElementById('rstep-' + step).classList.remove('active');
+  document.getElementById('rstep-' + step).classList.add('done');
+  document.getElementById('rstep-' + (step+1)).classList.add('active');
+}
+
+function regPrev(step) {
+  document.getElementById('reg-page-' + step).style.display = 'none';
+  document.getElementById('reg-page-' + (step-1)).style.display = 'block';
+  document.getElementById('rstep-' + step).classList.remove('active');
+  document.getElementById('rstep-' + (step-1)).classList.remove('done');
+  document.getElementById('rstep-' + (step-1)).classList.add('active');
+}
+
+function handlePhotos(input) {
+  const files = [...input.files];
+  const remaining = 5 - regPhotos.length;
+  files.slice(0, remaining).forEach(file => {
+    const url = URL.createObjectURL(file);
+    regPhotos.push(url);
+  });
+  renderPhotos();
+}
+
+function renderPhotos() {
+  const grid = document.getElementById('photo-grid');
+  grid.innerHTML = '';
+  regPhotos.forEach((url, i) => {
+    const div = document.createElement('div');
+    div.className = 'photo-thumb';
+    div.innerHTML = `
+      <img src="${url}" alt="사진${i+1}">
+      ${i===0 ? '<span class="photo-main-badge">대표</span>' : ''}
+      <button class="photo-del" onclick="removePhoto(${i})">✕</button>`;
+    grid.appendChild(div);
+  });
+  if (regPhotos.length < 5) {
+    const label = document.createElement('label');
+    label.className = 'photo-add-btn';
+    label.htmlFor = 'photo-input';
+    label.innerHTML = `
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M7 5l1.5-2h7L17 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      사진 추가`;
+    grid.appendChild(label);
+  }
+}
+
+function removePhoto(i) {
+  regPhotos.splice(i, 1);
+  renderPhotos();
+}
+
+function submitReg() {
+  const price = document.getElementById('reg-price').value;
+  const loc = document.getElementById('reg-loc').value.trim();
+  const phone = document.getElementById('reg-phone').value.trim();
+  if (!price) { alert('희망 판매가를 입력해주세요'); return; }
+  if (!loc) { alert('지역을 입력해주세요'); return; }
+  if (!phone) { alert('연락처를 입력해주세요'); return; }
+  closeModal('register');
+  // 완료 알림
+  const overlay = document.createElement('div');
+  overlay.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(14,13,11,0.7);display:flex;align-items:center;justify-content:center;';
+  overlay.innerHTML = `
+    <div style="background:white;border-radius:24px;padding:40px;text-align:center;max-width:320px;">
+      <div style="font-size:48px;margin-bottom:16px;">🎉</div>
+      <div style="font-size:20px;font-weight:500;margin-bottom:8px;">등록 완료!</div>
+      <div style="font-size:14px;color:#888;margin-bottom:24px;line-height:1.6;">매물이 성공적으로 등록되었습니다.<br>구매자 문의가 오면 알려드릴게요!</div>
+      <button onclick="this.closest('div').parentElement.remove()" style="width:100%;padding:13px;background:#0e0d0b;color:white;border:none;border-radius:100px;font-size:14px;font-weight:500;cursor:pointer;font-family:inherit;">확인</button>
+    </div>`;
+  document.body.appendChild(overlay);
+  // 폼 초기화
+  regPhotos = [];
+  document.getElementById('reg-cat').value = '';
+  document.getElementById('reg-name').value = '';
+  document.getElementById('reg-price').value = '';
+  document.getElementById('reg-loc').value = '';
+  document.getElementById('reg-phone').value = '';
+  document.getElementById('reg-desc').value = '';
+  document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('selected'));
+  // 단계 초기화
+  ['reg-page-1','reg-page-2','reg-page-3'].forEach((id,i) => {
+    document.getElementById(id).style.display = i===0 ? 'block' : 'none';
+  });
+  ['rstep-1','rstep-2','rstep-3'].forEach((id,i) => {
+    const el = document.getElementById(id);
+    el.classList.remove('active','done');
+    if(i===0) el.classList.add('active');
+  });
+  renderPhotos();
+}
+
+const LISTINGS = [
+  { id:1, emoji:'🧊', bg:'#f0ebe0', badge:'HOT', badgeClass:'badge-hot', invoice:'세금계산서',
+    cat:'식당·음식점', name:'삼성 업소용 냉장고 600L 스테인리스', loc:'서울 성동구',
+    region:'서울', price:1200000, orig:2800000, time:'2시간 전', views:142, wishes:18,
+    seller:'김사장', sellerInitial:'김', score:'열쇠 23개', rating:'4.8 (거래 23회)',
+    sellerInfo:'서울 성동구 · 응답률 92%',
+    desc:'2020년 구매, 3년 사용. 냉각 성능 이상 없음. 외관 스크래치 약간 있으나 기능 완벽. 식당 폐업으로 급처분합니다. 직거래 우선, 용달 연계 가능합니다.' },
+  { id:2, emoji:'☕', bg:'#fce8dc', badge:'NEW', badgeClass:'badge-new', invoice:'세금계산서',
+    cat:'카페·베이커리', name:'Nuova Simonelli 반자동 에스프레소 머신', loc:'경기 성남시',
+    region:'경기', price:1800000, orig:4500000, time:'5시간 전', views:87, wishes:34,
+    seller:'이사장', sellerInitial:'이', score:'열쇠 51개', rating:'4.9 (거래 51회)',
+    sellerInfo:'경기 성남시 · 응답률 98%',
+    desc:'2022년 이탈리아 직수입. 카페 운영 중단으로 처분. 그라인더 함께 판매 가능. 전문 세척 완료 상태. A급 컨디션입니다.' },
+  { id:3, emoji:'💻', bg:'#e8f5e9', badge:'저렴', badgeClass:'badge-sale', invoice:'현금영수증',
+    cat:'사무·IT', name:'카카오 셀프 키오스크 15인치 + 영수증 프린터', loc:'서울 강남구',
+    region:'서울', price:380000, orig:0, time:'어제', views:56, wishes:9,
+    seller:'박사장', sellerInitial:'박', score:'열쇠 8개', rating:'4.6 (거래 8회)',
+    sellerInfo:'서울 강남구 · 응답률 80%',
+    desc:'2023년 구매. 카페 운영 1년 후 폐업. 정상 작동. 프린터 롤지 2박스 포함. 박스 포장 상태로 드립니다.' },
+  { id:4, emoji:'🍳', bg:'#e8eaf6', badge:'NEW', badgeClass:'badge-new', invoice:'세금계산서',
+    cat:'식당·음식점', name:'업소용 6구 가스레인지 + 후드 세트', loc:'부산 해운대구',
+    region:'지방', price:650000, orig:1600000, time:'어제', views:73, wishes:21,
+    seller:'최사장', sellerInitial:'최', score:'열쇠 15개', rating:'4.7 (거래 15회)',
+    sellerInfo:'부산 해운대구 · 응답률 85%',
+    desc:'식당 폐업으로 정리합니다. 가스레인지 6구 + 대형 환기 후드 세트. 2021년식. 청소 완료 상태. 부산 직거래 가능.' },
+  { id:5, emoji:'🪑', bg:'#fff3e0', badge:'', badgeClass:'', invoice:'없음',
+    cat:'카페·베이커리', name:'카페 원목 테이블 4인용 + 의자 8개 세트', loc:'서울 마포구',
+    region:'서울', price:420000, orig:0, time:'2일 전', views:44, wishes:7,
+    seller:'정사장', sellerInitial:'정', score:'열쇠 5개', rating:'4.5 (거래 5회)',
+    sellerInfo:'서울 마포구 · 응답률 75%',
+    desc:'카페 인테리어 원목 테이블 4인용 2개 + 의자 8개. 2년 사용. 약간의 흠집 있으나 전체적으로 깔끔. 일괄 판매 원칙.' },
+  { id:6, emoji:'💡', bg:'#fce4ec', badge:'HOT', badgeClass:'badge-hot', invoice:'현금영수증',
+    cat:'인테리어·기타', name:'LED 네온사인 커스텀 제작 (카페 로고형)', loc:'인천 연수구',
+    region:'인천', price:150000, orig:320000, time:'2일 전', views:38, wishes:12,
+    seller:'한사장', sellerInitial:'한', score:'열쇠 11개', rating:'4.7 (거래 11회)',
+    sellerInfo:'인천 연수구 · 응답률 88%',
+    desc:'카페 폐업 정리. 커스텀 제작 LED 네온사인. 전원 정상. 벽 고정 부품 포함. 택배 가능(포장 신중히).' },
+];
+
+let wishList = new Set();
+let currentDetailId = null;
+let currentSort = '최신';
+
+// ── 카드 렌더 ──
+function renderCard(item) {
+  const wished = wishList.has(item.id);
+  const priceStr = '₩ ' + item.price.toLocaleString();
+  const origStr = item.orig ? '<span class="orig">₩ ' + item.orig.toLocaleString() + '</span>' : '';
+  const invoiceBadge = item.invoice === '세금계산서'
+    ? '<span style="display:inline-block;font-size:10px;background:#e8f0fe;color:#1a56db;padding:2px 7px;border-radius:4px;font-weight:500;margin-top:4px;">📋 세금계산서</span>'
+    : item.invoice === '현금영수증'
+    ? '<span style="display:inline-block;font-size:10px;background:#e8f5e9;color:#2e7d32;padding:2px 7px;border-radius:4px;font-weight:500;margin-top:4px;">🧾 현금영수증</span>'
+    : '';
+  return `
+  <div class="listing-card" data-id="${item.id}" data-price="${item.price}" data-region="${item.region}" data-cat="${item.cat}" data-wishes="${item.wishes}" onclick="openDetail(${item.id})">
+    <div class="listing-img" style="background:${item.bg};position:relative;">
+      ${item.emoji}
+      ${item.badge ? `<span class="listing-badge ${item.badgeClass}" style="position:absolute;top:12px;left:12px;">${item.badge}</span>` : ''}
+      <button class="wish-btn" onclick="event.stopPropagation();toggleWish(${item.id},this)" style="position:absolute;top:10px;right:10px;background:rgba(255,255,255,0.9);border:none;border-radius:50%;width:34px;height:34px;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;">
+        ${wished ? '❤️' : '🤍'}
+      </button>
+    </div>
+    <div class="listing-body">
+      <div class="listing-cat">${item.cat}</div>
+      <div class="listing-name">${item.name}</div>
+      <div class="listing-loc">📍 ${item.loc} · ${item.time}</div>
+      ${invoiceBadge}
+      <div class="listing-footer" style="margin-top:8px;">
+        <div class="listing-price">${origStr}${priceStr}</div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="font-size:11px;color:#aaa;">🤍 ${item.wishes + (wished?1:0)}</span>
+          <button class="listing-contact" onclick="event.stopPropagation();openModal('contact')">💬</button>
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
+// ── 전체 렌더 ──
+function renderListings(items) {
+  const grid = document.getElementById('listingGrid');
+  const noResult = document.getElementById('no-result');
+  const count = document.getElementById('result-count');
+  if (!items.length) {
+    grid.innerHTML = '';
+    noResult.style.display = 'block';
+  } else {
+    noResult.style.display = 'none';
+    grid.innerHTML = items.map(renderCard).join('');
+    count.innerHTML = `전체 <strong>${items.length}개</strong> 매물`;
+  }
+}
+
+// ── 필터 + 검색 ──
+function getFiltered() {
+  const q = (document.getElementById('search-input').value || '').toLowerCase();
+  const region = document.getElementById('filter-region').value;
+  const cat = document.getElementById('filter-cat').value;
+  const price = document.getElementById('filter-price').value;
+  const invoice = document.getElementById('filter-invoice').value;
+
+  return LISTINGS.filter(item => {
+    if (q && !item.name.toLowerCase().includes(q) && !item.cat.toLowerCase().includes(q)) return false;
+    if (region && item.region !== region) return false;
+    if (cat && !item.cat.includes(cat)) return false;
+    if (invoice && item.invoice !== invoice) return false;
+    if (price) {
+      const [min, max] = price.split('~').map(v => v ? parseInt(v) * 10000 : null);
+      if (min && max && (item.price < min || item.price > max)) return false;
+      if (!min && max && item.price > max) return false;
+      if (min && !max && item.price < min) return false;
+    }
+    return true;
+  });
+}
+
+function filterListings() {
+  let items = getFiltered();
+  items = applySortTo(items, currentSort);
+  renderListings(items);
+}
+
+// ── 정렬 ──
+function applySortTo(items, sort) {
+  if (sort === '낮은가격') return [...items].sort((a,b) => a.price - b.price);
+  if (sort === '높은가격') return [...items].sort((a,b) => b.price - a.price);
+  if (sort === '찜') return [...items].sort((a,b) => b.wishes - a.wishes);
+  return items; // 최신순 = 기본
+}
+
+function sortListings(el, sort) {
+  currentSort = sort;
+  document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+  filterListings();
+}
+
+// ── 찜하기 ──
+function toggleWish(id, btn) {
+  if (wishList.has(id)) { wishList.delete(id); if(btn) btn.textContent = '🤍'; }
+  else { wishList.add(id); if(btn) btn.textContent = '❤️'; }
+  // 상세 모달 버튼도 동기화
+  if (currentDetailId === id) syncDetailWish(id);
+  filterListings();
+}
+
+function syncDetailWish(id) {
+  const w = wishList.has(id);
+  const b1 = document.getElementById('detail-wish-btn');
+  const b2 = document.getElementById('detail-wish-full');
+  if(b1) b1.textContent = w ? '❤️' : '🤍';
+  if(b2) b2.textContent = w ? '❤️' : '🤍';
+}
+
+function toggleWishDetail() {
+  if (!currentDetailId) return;
+  toggleWish(currentDetailId, null);
+  syncDetailWish(currentDetailId);
+}
+
+// ── 상세 페이지 ──
+function openDetail(id) {
+  const item = LISTINGS.find(i => i.id === id);
+  if (!item) return;
+  currentDetailId = id;
+
+  // 이모지 설정
+  const imgEl = document.getElementById('detail-img');
+  imgEl.style.background = item.bg;
+  imgEl.style.fontSize = '80px';
+  // 기존 텍스트노드 교체
+  [...imgEl.childNodes].forEach(n => { if(n.nodeType === 3) n.remove(); });
+  imgEl.insertBefore(document.createTextNode(item.emoji), imgEl.firstChild);
+
+  const badge = document.getElementById('detail-badge');
+  badge.textContent = item.badge;
+  badge.className = 'listing-badge ' + item.badgeClass;
+  badge.style.cssText = 'position:absolute;top:12px;left:12px;font-size:12px;' + (item.badge ? '' : 'display:none');
+
+  document.getElementById('detail-cat').textContent = item.cat;
+  document.getElementById('detail-name').textContent = item.name;
+  document.getElementById('detail-price').textContent = '₩ ' + item.price.toLocaleString();
+  document.getElementById('detail-orig').textContent = item.orig ? '정가 ₩ ' + item.orig.toLocaleString() : '';
+  document.getElementById('detail-desc').textContent = item.desc;
+  document.getElementById('detail-loc').textContent = '📍 ' + item.loc;
+  document.getElementById('detail-time').textContent = item.time;
+  document.getElementById('detail-views').textContent = item.views + '회';
+  document.getElementById('detail-wishes').textContent = (item.wishes + (wishList.has(id) ? 1 : 0)) + '개';
+  document.getElementById('detail-avatar').textContent = item.sellerInitial;
+  document.getElementById('detail-seller').textContent = item.seller;
+  document.getElementById('detail-score-text').textContent = item.score;
+  document.getElementById('detail-seller-info').textContent = item.sellerInfo;
+  document.getElementById('detail-rating').textContent = item.rating;
+
+  syncDetailWish(id);
+  openModal('detail');
+}
+
+// ── 초기 렌더 ──
+renderListings(LISTINGS);
+
+function filterCategory(cat) {
+  document.getElementById('filter-cat').value = cat;
+  document.getElementById('listings').scrollIntoView({ behavior: 'smooth' });
+  filterListings();
+}
+
+
+// ══════════════════════════════════════════════
+//  폐업몰 보안 시스템 ULTRA MAX
+//  당근마켓·번개장터 수준 연락처 차단
+// ══════════════════════════════════════════════
+
+// ① 딥 정규화 - 모든 우회 패턴을 원형 복원
+function normalizeText(t) {
+  let s = t;
+
+  // 제로폭·보이지않는 문자 제거
+  s = s.replace(/[\u200b-\u200f\u2028\u2029\u202a-\u202e\u2060-\u2064\ufeff\u00ad]/g, '');
+
+  // 전각 → 반각 (ａ→a, １→1 등)
+  s = s.replace(/[\uff01-\uff5e]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xfee0));
+  s = s.replace(/\u3000/g, ' '); // 전각 공백
+
+  // 유니코드 유사문자 치환 (○,◌,⊙ 등 → 0 / ⅼ,ǀ → l 등)
+  s = s.replace(/[０-９]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xff10 + 48));
+  s = s.replace(/[Ａ-Ｚ]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xff21 + 65));
+  s = s.replace(/[ａ-ｚ]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xff41 + 97));
+
+  // 자주 쓰는 특수→알파벳 치환 우회
+  s = s.replace(/[@＠]/g,'@').replace(/[·•⋅∙・]/g,'').replace(/[ː:：꽃]/g,':');
+
+  // 한글 자모 분리 복원
+  const jamoMap = {
+    'ㄱ':'g','ㄴ':'n','ㄷ':'d','ㄹ':'r','ㅁ':'m','ㅂ':'b','ㅅ':'s',
+    'ㅇ':'','ㅈ':'j','ㅊ':'ch','ㅋ':'k','ㅌ':'t','ㅍ':'p','ㅎ':'h',
+    'ㅏ':'a','ㅑ':'ya','ㅓ':'eo','ㅕ':'yeo','ㅗ':'o','ㅛ':'yo',
+    'ㅜ':'u','ㅠ':'yu','ㅡ':'eu','ㅣ':'i','ㅐ':'ae','ㅔ':'e',
+  };
+  // 자모 → 로마자 (불완전하지만 패턴 보조용)
+  Object.keys(jamoMap).forEach(k => { s = s.replace(new RegExp(k,'g'), jamoMap[k]); });
+
+  // 구분자 통일 (점,하이픈,슬래시,파이프,별,물결 → 공백)
+  s = s.replace(/[.\-_\/\\|*~`+=#!?^&%$<>{}[\]()]/g, ' ');
+
+  // 한글 숫자 → 아라비아
+  s = s.replace(/공|영/g,'0').replace(/일/g,'1').replace(/이/g,'2')
+       .replace(/삼/g,'3').replace(/사/g,'4').replace(/오/g,'5')
+       .replace(/육/g,'6').replace(/칠/g,'7').replace(/팔/g,'8').replace(/구/g,'9');
+
+  // 연속 공백 → 단일
+  s = s.replace(/\s+/g, ' ').trim();
+  return s;
+}
+
+// ② 숫자만 뽑기 (전화번호용)
+function digitsOnly(s) {
+  return s.replace(/[^0-9]/g,'');
+}
+
+// ③ 전화번호 전용 체크 (숫자만 추출 후 패턴 매칭)
+function hasPhoneNumber(raw) {
+  // 원본 + 정규화 둘 다 체크
+  const targets = [raw, normalizeText(raw)];
+  const phoneRe = /01[016789]\s*[\s\-]?\s*\d{3,4}\s*[\s\-]?\s*\d{4}/;
+  // 숫자 연속 11자리 (공백제거 후)
+  const stripped = digitsOnly(raw);
+  if (/^01[016789]\d{7,8}$/.test(stripped)) return true;
+  // 숫자 사이에 공백/하이픈 허용
+  if (targets.some(t => phoneRe.test(t))) return true;
+  // 070, 02, 031~099 지역번호
+  if (/0[2-9]\d{1,2}[\s\-]?\d{3,4}[\s\-]?\d{4}/.test(raw)) return true;
+  return false;
+}
+
+// ④ 핵심 키워드 사전 (정규화된 텍스트에서 검색)
+//    정규화 후엔 한글이 로마자로 변환되므로 로마자 기준으로도 패턴 작성
+const KEYWORD_PATTERNS = [
+  // ── 카카오 계열 ──
+  { re: /k\s*a\s*k\s*a\s*o/gi,           label: '카카오ID' }, // kakao (띄어쓰기 우회)
+  { re: /카\s*카\s*오/g,                  label: '카카오ID' }, // 한글 잔여
+  { re: /카\s*톡/g,                       label: '카카오ID' },
+  { re: /k\s*t\s*alk/gi,                  label: '카카오ID' }, // ktalk
+  { re: /오\s*픈\s*채\s*팅/g,             label: '오픈채팅' },
+  { re: /open\s*chat/gi,                  label: '오픈채팅' },
+  { re: /카\s*오\s*톡/g,                  label: '카카오ID' }, // 순서 바꿔 우회
+  { re: /k\s*a\s*o\s*t/gi,               label: '카카오ID' }, // kaot 변형
+
+  // ── 라인 ──
+  { re: /l\s*i\s*n\s*e\s*(i\s*d)?/gi,    label: '라인ID'   },
+  { re: /라\s*인/g,                       label: '라인ID'   },
+
+  // ── 텔레그램 ──
+  { re: /t\s*e\s*l\s*e\s*g\s*r\s*a\s*m/gi, label: '텔레그램' },
+  { re: /텔\s*레\s*그\s*램/g,             label: '텔레그램' },
+  { re: /텔\s*레\s*그/g,                  label: '텔레그램' },
+  { re: /t\.me/gi,                        label: '텔레그램' },
+
+  // ── 인스타 ──
+  { re: /i\s*n\s*s\s*t\s*a\s*(g\s*r\s*a\s*m)?/gi, label: '인스타ID' },
+  { re: /인\s*스\s*타/g,                  label: '인스타ID' },
+
+  // ── 네이버 밴드 ──
+  { re: /n\s*a\s*v\s*e\s*r/gi,           label: '네이버'   },
+  { re: /b\s*a\s*n\s*d/gi,               label: '밴드'     },
+  { re: /밴\s*드/g,                       label: '밴드'     },
+
+  // ── 페이스북/왓츠앱/위챗 ──
+  { re: /f\s*a\s*c\s*e\s*b\s*o\s*o\s*k/gi, label: '페이스북' },
+  { re: /w\s*h\s*a\s*t\s*s\s*a\s*p\s*p/gi, label: '왓츠앱' },
+  { re: /w\s*e\s*c\s*h\s*a\s*t/gi,       label: '위챗'     },
+  { re: /위\s*챗/g,                       label: '위챗'     },
+
+  // ── 이메일 ──
+  { re: /[a-zA-Z0-9._%+\-]{2,}@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}/g, label: '이메일' },
+  { re: /골뱅이/g,                        label: '이메일'   }, // @ 우회
+
+  // ── @아이디 ──
+  { re: /@[a-zA-Z0-9_가-힣]{2,}/g,       label: 'SNS ID'  },
+
+  // ── 아이디 직접 입력 ──
+  { re: /(아\s*이\s*디|i\s*d)\s*[:=]?\s*[a-zA-Z0-9가-힣_]{2,}/gi, label: 'ID' },
+
+  // ── URL/링크 ──
+  { re: /https?\s*:\s*\/\s*\//gi,        label: '외부링크' },
+  { re: /www\s*\./gi,                    label: '외부링크' },
+  { re: /\.\s*(com|kr|net|org|io|me|app|link|shop|store)\b/gi, label: '외부링크' },
+
+  // ── 숫자 나열 (전화번호 숫자 분리 우회: 010 1234 5678) ──
+  { re: /\b0\s*1\s*[016789]\s*[\s\-]?\s*\d\s*\d\s*\d\s*\d?\s*[\s\-]?\s*\d\s*\d\s*\d\s*\d\b/g, label: '전화번호' },
+];
+
+// ⑤ 외부 거래 유도 문구
+const BYPASS_PATTERNS = [
+  /따\s*로\s*(연락|문의|얘기|통화|카톡|채팅)/gi,
+  /직\s*접\s*(연락|문의|통화|카톡|채팅)/gi,
+  /개\s*인\s*(연락|문의|채팅|카톡)/gi,
+  /(플랫폼|앱|사이트|여기)\s*(말고|밖|외)/gi,
+  /다\s*른\s*데\s*(서|로)?/gi,
+  /문\s*자\s*(주세요|드릴게요|로)/gi,
+  /전\s*화\s*(주세요|드릴게요|로)/gi,
+  /연\s*락\s*처\s*(드릴게요|알려|줄게)/gi,
+  /나\s*중\s*에\s*(연락|카톡|문자)/gi,
+  /번\s*호\s*(드릴게요|알려|줄게)/gi,
+];
+
+// ⑥ XSS 방지
+function escapeHtml(s) {
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+          .replace(/"/g,'&quot;').replace(/'/g,'&#x27;');
+}
+
+// ⑦ 메인 마스킹 함수
+function maskMessage(rawText) {
+  const norm = normalizeText(rawText);
+  let masked = norm;
+  let wasmasked = false;
+  let reasons = [];
+
+  // 전화번호 별도 체크
+  if (hasPhoneNumber(rawText)) {
+    wasmasked = true;
+    reasons.push('전화번호');
+    masked = masked.replace(/\b0\s*1\s*[016789][\s\d\-]{7,11}\b/g, '[🔒 전화번호 보호됨]');
+    // 숫자만 있는 경우 fallback
+    masked = masked.replace(/01[016789]\d{7,8}/g, '[🔒 전화번호 보호됨]');
+  }
+
+  // 키워드 패턴 전체 순회
+  KEYWORD_PATTERNS.forEach(({ re, label }) => {
+    re.lastIndex = 0;
+    const replaced = masked.replace(re, `[🔒 ${label} 보호됨]`);
+    if (replaced !== masked) { wasmasked = true; reasons.push(label); }
+    masked = replaced;
+    re.lastIndex = 0;
+  });
+
+  return {
+    masked: escapeHtml(masked),
+    wasmasked,
+    reasons: [...new Set(reasons)]
+  };
+}
+
+// ⑧ 우회 유도 감지
+function hasBypassIntent(text) {
+  const norm = normalizeText(text);
+  return BYPASS_PATTERNS.some(re => { re.lastIndex = 0; const r = re.test(norm); re.lastIndex = 0; return r; });
+}
+
+// ⑨ 채팅 전송
+function sendChat() {
+  const input = document.getElementById('chat-input');
+  const text = input.value.trim();
+  if (!text) return;
+
+  const linkWarning = document.getElementById('link-warning');
+  const maskWarning = document.getElementById('mask-warning');
+  linkWarning.style.display = 'none';
+
+  // 우회 유도 감지
+  if (hasBypassIntent(text)) {
+    linkWarning.innerHTML = '⚠️ 외부 거래 유도 문구가 감지되었습니다.<br>모든 거래는 <strong>폐업몰 안에서</strong> 진행해주세요.';
+    linkWarning.style.display = 'block';
+    setTimeout(() => { linkWarning.style.display = 'none'; }, 5000);
+  }
+
+  // 연락처 마스킹
+  const { masked, wasmasked, reasons } = maskMessage(text);
+
+  if (wasmasked) {
+    maskWarning.innerHTML = `🔒 <strong>${reasons.join(', ')}</strong> 정보가 자동 보호되었습니다.`;
+    maskWarning.style.display = 'block';
+    setTimeout(() => { maskWarning.style.display = 'none'; }, 5000);
+  }
+
+  // 메시지 렌더 (XSS 안전)
+  const messages = document.getElementById('chat-messages');
+  const bubble = document.createElement('div');
+  bubble.style.cssText = 'display:flex;gap:8px;align-items:flex-start;flex-direction:row-reverse;';
+  const msgDiv = document.createElement('div');
+  msgDiv.style.textAlign = 'right';
+  msgDiv.innerHTML = `
+    <div style="font-size:11px;color:#aaa;margin-bottom:3px;">나</div>
+    <div style="background:#0e0d0b;color:white;border-radius:10px 0 10px 10px;padding:10px 14px;font-size:13px;max-width:260px;line-height:1.5;display:inline-block;word-break:break-all;">${masked}</div>
+    ${wasmasked ? `<div style="font-size:10px;color:#e85c2a;margin-top:3px;">🔒 ${reasons.join(', ')} 자동 보호됨</div>` : ''}`;
+  const avatar = document.createElement('div');
+  avatar.style.cssText = 'width:30px;height:30px;border-radius:50%;background:#0e0d0b;display:flex;align-items:center;justify-content:center;font-size:11px;color:white;font-weight:500;flex-shrink:0;';
+  avatar.textContent = '나';
+  bubble.appendChild(avatar);
+  bubble.appendChild(msgDiv);
+  messages.appendChild(bubble);
+  messages.scrollTop = messages.scrollHeight;
+  input.value = '';
+}
+
+// Enter 전송
+document.getElementById('chat-input').addEventListener('keydown', function(e) {
+  if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendChat(); }
+});
+
+// 붙여넣기 실시간 감지
+document.getElementById('chat-input').addEventListener('paste', function() {
+  setTimeout(() => {
+    const text = this.value;
+    const lw = document.getElementById('link-warning');
+    if (hasBypassIntent(text) || maskMessage(text).wasmasked) {
+      lw.innerHTML = '⚠️ 연락처 또는 외부 거래 유도 문구가 감지되었습니다.';
+      lw.style.display = 'block';
+      setTimeout(() => { lw.style.display = 'none'; }, 4000);
+    }
+  }, 50);
+});
+
+function confirmDeal() {
+  closeModal('contact');
+  openModal('deal');
+}
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.listing-card, .cat-card, .step').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(20px)';
+  el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
